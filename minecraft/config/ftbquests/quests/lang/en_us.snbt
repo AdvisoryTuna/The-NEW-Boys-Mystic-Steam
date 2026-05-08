@@ -1,0 +1,33 @@
+{
+	chapter.2AD72CA4D27CDACE.title: "New Beginnings!"
+	chapter_group.282D8C7AFD61DA87.title: "Start Here!"
+	file.0000000000000001.title: "The NEW Boys"
+	quest.073E53EE2A37A066.quest_subtitle: "Nearly there!"
+	quest.073E53EE2A37A066.title: "Treasure Balloons!"
+	quest.168E158018B1774E.quest_desc: ["Welcome to The NEW Boys: Mystic and Steam! Please, gather your bearings, supplies, and gander at the selected mods within this modpack to understand whats inside. Let's begin!"]
+	quest.168E158018B1774E.title: "Start Here!"
+	quest.1EA7E17D12572A8E.quest_desc: ["Congrats! Take this token as an achievement of collecting all them balloons. Hopefully, Monkey Village will finally be safe. "]
+	quest.1EA7E17D12572A8E.quest_subtitle: "I knew you can do it!"
+	quest.1EA7E17D12572A8E.title: "Treasure Balloons"
+	quest.201A85EA43392B38.quest_subtitle: "Keep at 'em!"
+	quest.201A85EA43392B38.title: "Treasure Balloons!"
+	quest.2745A419562E6C1B.quest_desc: [
+		"Once and awhile, pay attention to the sky! Occasional treasure balloons of varied rarity will float above you. Just make sure to aim true and collect your reward!"
+		"{image:realmrpg_balloons:item/legendary_treasure_balloon width:100 height:100 align:center}"
+	]
+	quest.2745A419562E6C1B.quest_subtitle: "Look--in the sky! "
+	quest.2745A419562E6C1B.title: "Treasure Balloons!"
+	quest.55ED85B763DD5F2D.quest_subtitle: "Keep on collectin'!"
+	quest.55ED85B763DD5F2D.title: "Treasure Balloons!"
+	task.2FAB6ED04C4EE589.title: "DINOS!!!"
+	task.3C316A8EE7736A16.title: "Artifacts!"
+	task.45F7BDF38077AD97.title: "Delightful!"
+	task.4658DAFB469BFF38.title: "Create"
+	task.508FD36CAC1579A4.title: "Welcome!"
+	task.6759489803B8BD6E.title: "Exploration Focused"
+	task.6A34CE5C70F126AD.title: "Floating Islands!"
+	task.72502116A289C20D.title: "Iron's Will and Iron's Spells!"
+	task.78ECCEEC1F2ED76F.title: "Welcome!"
+	task.7A649F27EFF08D12.title: "Exploration"
+	task.7BF8DAEAB38771E0.title: "Welcome!"
+}

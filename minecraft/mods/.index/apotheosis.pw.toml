@@ -1,0 +1,17 @@
+name = "Apotheosis"
+filename = "Apotheosis-1.21.1-8.5.2.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+url = ""
+hash-format = "sha1"
+hash = "eb484177b383dc397bfa37d06ef09ec39053bb50"
+
+[update]
+[update.curseforge]
+file-id = 7703848
+project-id = 313970
+
+[update.do_updates]
+do_updates = "true"

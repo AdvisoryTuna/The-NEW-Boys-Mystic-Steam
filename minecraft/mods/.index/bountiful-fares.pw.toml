@@ -1,0 +1,21 @@
+filename = 'bountifulfares-neoforge-1.21.1-3.0.8.jar'
+name = 'Bountiful Fares'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.8'
+
+[download]
+hash = '91e2b1fdf1d90a4125e425945b89116c108fa5500df82850ede8c49253625d0f3ea24dd642e2bd92d694b744efd9988e4fdfd7fd54dfd5b0f1edb4d2ef367580'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YgrSDjlb/versions/s3icB7po/bountifulfares-neoforge-1.21.1-3.0.8.jar'
+
+[update.modrinth]
+mod-id = 'YgrSDjlb'
+version = 's3icB7po'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bgDhVmqz'
+type = 'REQUIRED'

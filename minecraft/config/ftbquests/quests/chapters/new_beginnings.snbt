@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "new_beginnings"
+	group: "282D8C7AFD61DA87"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "2AD72CA4D27CDACE"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createdeco:decal_warning"
+			}
+			id: "168E158018B1774E"
+			rewards: [
+				{
+					count: 16
+					id: "7A6F751DB94D99A1"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "2E0477DB8DC1CAEA"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "1CDECF8C918C0493"
+					item: {
+						count: 1
+						id: "minecraft:stone_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "2326B2BBB4BB86A9"
+					item: {
+						count: 1
+						id: "minecraft:stone_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "5EAE543392996092"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "4333D977A7066573"
+					item: {
+						count: 1
+						id: "vc_gliders:paraglider_wood"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "78ECCEEC1F2ED76F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4F33EAA230CBDF3E"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7A649F27EFF08D12"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "2E262412F644ACC2"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "29DDF031D77E4ECA"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			id: "089BD1E0C05F9C0D"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "0B22FE830A1083D7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+	]
+}

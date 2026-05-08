@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"wan_ancient_beasts:eater_tooth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:ancient_club"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

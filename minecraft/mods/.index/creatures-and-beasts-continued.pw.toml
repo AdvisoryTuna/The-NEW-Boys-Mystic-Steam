@@ -1,0 +1,17 @@
+name = "Creatures and Beasts: Continued"
+filename = "CNB-1.21.1-neoforge-1.7.4.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+url = ""
+hash-format = "sha1"
+hash = "7a0eadb7e1fb74ea673f9dd3b6abea021d180517"
+
+[update]
+[update.curseforge]
+file-id = 8038794
+project-id = 1197295
+
+[update.do_updates]
+do_updates = "true"

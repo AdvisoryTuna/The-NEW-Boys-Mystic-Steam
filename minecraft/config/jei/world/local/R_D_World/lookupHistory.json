@@ -1,0 +1,15 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"jurassicsaga:low_powered_pole"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:geothermal_machine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:substation"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:corrugated_iron"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:corrugated_iron_brown"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:apatosaurus_coin","components":{"jurassicsaga:gene_id_1":{"js.genetic_data.name.base":"jurassicsaga:apatosaurus","js.genetic_data.name.donor":"","js.genetic_data.quality.base":100,"js.genetics.activetime":0,"js.genetics.type":0,"js.genetic_data.quality.donor.quality":0,"js.genetics.stunted":0,"js.genetic_data.size_dimorphism":0.0,"js.genetic_data.seed":-1,"js.genetic_data.size":0}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:jurassic_mosquito_in_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"jurassicsaga:carboniferous_megabug_part_in_amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"vc_gliders:reinforced_paper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"vc_gliders:paraglider_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"arcaneessenceblock:essence_sack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:oak_log"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
