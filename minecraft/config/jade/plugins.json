@@ -52,12 +52,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "ars_nouveau": {
-    "mob_jar": true
-  },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -78,11 +72,11 @@
     "entity": true,
     "entity_variant": true
   },
-  "jadeaddons.lootr": {
-    "info": true
-  },
   "ftbquests": {
     "barrier": true
+  },
+  "immersiveengineering": {
+    "multiblock_icon": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -98,10 +92,25 @@
   "apotheosis": {
     "adventure": true
   },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "ars_nouveau": {
+    "mob_jar": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "jadeaddons.lootr": {
+    "info": true
+  },
+  "supplementaries": {
+    "hat_stand": true
+  },
   "jurassicsaga": {
     "animal": true
   },
-  "apothic_enchanting": {
-    "ench": true
+  "corpse": {
+    "corpse": true
   }
 }

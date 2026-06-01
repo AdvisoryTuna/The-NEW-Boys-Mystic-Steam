@@ -1,0 +1,19 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/mechanical_saw","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:wrench"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:ladder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:mechanical_crafter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/kinetics/whisk","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/mechanical_mixer","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:windmill_bearing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/kinetics/rotation_speed_controller","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/vertical_gearbox","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/encased_chain_drive_from_zinc","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:cart_assembler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/kinetics/mechanical_plough","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:filter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"bits_n_bobs:small_bevel_cogwheel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"bits_n_bobs:large_bevel_cogwheel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

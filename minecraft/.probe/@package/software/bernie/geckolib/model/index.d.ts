@@ -1,0 +1,37 @@
+import { $BiConsumer_ } from "@package/java/util/function";
+import { $RenderType } from "@package/net/minecraft/client/renderer";
+import { $DataTicket } from "@package/software/bernie/geckolib/constant/dataticket";
+import { $ResourceLocation, $ResourceLocation_ } from "@package/net/minecraft/resources";
+import { $GeoBone, $BakedGeoModel } from "@package/software/bernie/geckolib/cache/object";
+import { $GeoRenderer } from "@package/software/bernie/geckolib/renderer";
+import { $GeoAnimatable } from "@package/software/bernie/geckolib/animatable";
+import { $Animation, $AnimationProcessor, $AnimationState } from "@package/software/bernie/geckolib/animation";
+
+declare module "@package/software/bernie/geckolib/model" {
+    export class $GeoModel<T extends $GeoAnimatable> {
+        getBakedModel(arg0: $ResourceLocation_): $BakedGeoModel;
+        getAnimation(arg0: T, arg1: string): $Animation;
+        setCustomAnimations(arg0: T, arg1: number, arg2: $AnimationState<T>): void;
+        getRenderType(arg0: T, arg1: $ResourceLocation_): $RenderType;
+        applyMolangQueries(arg0: $AnimationState<T>, arg1: number): void;
+        getBone(arg0: string): ($GeoBone) | undefined;
+        getAnimationResourceFallbacks(arg0: T): $ResourceLocation[];
+        getAnimationProcessor(): $AnimationProcessor<T>;
+        addAdditionalStateData(arg0: T, arg1: number, arg2: $BiConsumer_<$DataTicket<T>, T>): void;
+        getAnimationResource(arg0: T): $ResourceLocation;
+        handleAnimations(arg0: T, arg1: number, arg2: $AnimationState<T>, arg3: number): void;
+        getModelResource(arg0: T, arg1: $GeoRenderer<T>): $ResourceLocation;
+        /**
+         * @deprecated
+         */
+        getModelResource(arg0: T): $ResourceLocation;
+        crashIfBoneMissing(): boolean;
+        /**
+         * @deprecated
+         */
+        getTextureResource(arg0: T): $ResourceLocation;
+        getTextureResource(arg0: T, arg1: $GeoRenderer<T>): $ResourceLocation;
+        constructor();
+        get animationProcessor(): $AnimationProcessor<T>;
+    }
+}

@@ -1,0 +1,712 @@
+---- Minecraft Crash Report ----
+
+// Hi. I'm Connector, and I'm a crashaholic
+=========================
+SINYTRA CONNECTOR IS PRESENT!
+Please verify issues are not caused by Connector before reporting them to mod authors.
+If you're unsure, file a report on Connector's issue tracker found at https://github.com/Sinytra/Connector/issues.
+=========================
+
+
+
+// dude... thats so mossed up...
+Please make sure this issue is not caused by Sable before reporting it to other mod authors.
+If you cannot reproduce it without Sable, file a report on the issue tracker
+https://github.com/ryanhcode/sable/issues
+
+// There are four lights!
+
+Time: 2026-05-26 19:42:22
+Description: Exception in server tick loop
+
+java.util.concurrent.CompletionException: java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 33
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?] {re:mixin}
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?] {re:mixin}
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.doRunTask(ServerChunkCache.java:559) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:568) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:275) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.chunk_deadlock.ServerChunkCacheAccessor from mod modernfix,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.spawning.ServerChunkCacheMixin from mod lithium,pl:mixin:APP:sable.mixins.json:level_accelerator.ServerChunkCacheAccessor from mod sable,pl:mixin:APP:sable.mixins.json:plot.ServerChunkCacheMixin from mod sable,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:860) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:849) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:132) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:821) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.mixinextras$bridge$managedBlock$300(MinecraftServer.java) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.wrapOperation$zmh000$modernfix$managedBlock(MinecraftServer.java:2154) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:826) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:712) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {re:mixin}
+Caused by: java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 33
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.ints.Int2BooleanOpenHashMap.rehash(Int2BooleanOpenHashMap.java:1335) ~[fastutil-8.5.12.jar%23145!/:?] {}
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.ints.Int2BooleanOpenHashMap.insert(Int2BooleanOpenHashMap.java:257) ~[fastutil-8.5.12.jar%23145!/:?] {}
+	at MC-BOOTSTRAP/it.unimi.dsi.fastutil@8.5.12/it.unimi.dsi.fastutil.ints.Int2BooleanOpenHashMap.computeIfAbsent(Int2BooleanOpenHashMap.java:456) ~[fastutil-8.5.12.jar%23145!/:?] {}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.physics.chunk.VoxelNeighborhoodState$1.apply(VoxelNeighborhoodState.java:31) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.physics.chunk.VoxelNeighborhoodState$1.apply(VoxelNeighborhoodState.java:26) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.physics.chunk.VoxelNeighborhoodState.isSolid(VoxelNeighborhoodState.java:66) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.physics.chunk.VoxelNeighborhoodState.getState(VoxelNeighborhoodState.java:104) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.physics.impl.rapier.RapierPhysicsPipeline.handleBlockChange(RapierPhysicsPipeline.java:512) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.sublevel.system.SubLevelPhysicsSystem.handleBlockChange(SubLevelPhysicsSystem.java:451) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:mixin,re:classloading}
+	at TRANSFORMER/sable@1.2.2/dev.ryanhcode.sable.SableCommonEvents.handleBlockChange(SableCommonEvents.java:91) ~[sable-neoforge-1.21.1-1.2.2.jar%23548!/:1.2.2] {re:mixin,re:classloading,pl:mixin:APP:aeronautics.mixins.json:sable_hooks.SableCommonEventsMixin from mod aeronautics,pl:mixin:APP:simulated.mixins.json:sable_hooks.SableCommonEventsMixin from mod simulated,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.chunk.LevelChunk.wrapOperation$hkm000$sable$setBlockState(LevelChunk.java:7802) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithium.mixins.json:world.inline_block_access.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:collections.block_entity_tickers.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.world.block_entity_ticking.support_cache.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.chunk_status_tracking.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.sleeping.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.combined_heightmap_update.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.game_events.dispatch.LevelChunkMixin from mod lithium,pl:mixin:APP:aeronautics.mixins.json:balloon.LevelChunkMixin from mod aeronautics,pl:mixin:APP:ohthetreesyoullgrow.mixins.json:chunk.MixinLevelChunk from mod ohthetreesyoullgrow,pl:mixin:APP:corgilib-common.mixins.json:chunk.MixinLevelChunk from mod corgilib,pl:mixin:APP:flywheel.impl.mixins.json:visualmanage.LevelChunkMixin from mod flywheel,pl:mixin:APP:lootr-common.mixins.json:ticker.MixinLevelChunk from mod lootr,pl:mixin:APP:fabric-lifecycle-events-v1.client.mixins.json:WorldChunkMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:copycats-common.mixins.json:foundation.copycat.migration.LevelChunkMixin from mod copycats,pl:mixin:APP:sable.mixins.json:plot.LevelChunkMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.lighting.LevelChunkMixin from mod sable,pl:mixin:APP:moonlight-common.mixins.json:LevelChunkMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:249) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithium.mixins.json:world.inline_block_access.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:collections.block_entity_tickers.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.world.block_entity_ticking.support_cache.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.chunk_status_tracking.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.sleeping.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.combined_heightmap_update.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.game_events.dispatch.LevelChunkMixin from mod lithium,pl:mixin:APP:aeronautics.mixins.json:balloon.LevelChunkMixin from mod aeronautics,pl:mixin:APP:ohthetreesyoullgrow.mixins.json:chunk.MixinLevelChunk from mod ohthetreesyoullgrow,pl:mixin:APP:corgilib-common.mixins.json:chunk.MixinLevelChunk from mod corgilib,pl:mixin:APP:flywheel.impl.mixins.json:visualmanage.LevelChunkMixin from mod flywheel,pl:mixin:APP:lootr-common.mixins.json:ticker.MixinLevelChunk from mod lootr,pl:mixin:APP:fabric-lifecycle-events-v1.client.mixins.json:WorldChunkMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:copycats-common.mixins.json:foundation.copycat.migration.LevelChunkMixin from mod copycats,pl:mixin:APP:sable.mixins.json:plot.LevelChunkMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.lighting.LevelChunkMixin from mod sable,pl:mixin:APP:moonlight-common.mixins.json:LevelChunkMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.Level.setBlock(Level.java:236) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithium.mixins.json:alloc.chunk_random.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.collisions.empty_space.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.accessors.LevelAccessor from mod lithium,pl:mixin:APP:lithium.mixins.json:util.block_entity_retrieval.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.data_storage.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.chunk_tickable.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.sleeping.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.inline_block_access.LevelMixin from mod lithium,pl:mixin:APP:lithium-neoforge.mixins.json:block.hopper.LevelMixin from mod lithium,pl:mixin:APP:flywheel.impl.mixins.json:LevelMixin from mod flywheel,pl:mixin:APP:yumi_mc_core.mixins.json:crash.LevelMixin from mod yumi_mc_core,pl:mixin:APP:common.voxy.mixins.json:minecraft.MixinWorld from mod voxy,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:WorldMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:LevelMixin from mod kubejs,pl:mixin:APP:sliceanddice.mixins.json:LevelMixin from mod sliceanddice,pl:mixin:APP:sable.mixins.json:entity.entity_sublevel_collision.LevelMixin from mod sable,pl:mixin:APP:sable.mixins.json:world_border.LevelMixin from mod sable,pl:mixin:APP:sable-neoforge.mixins.json:compatibility.create.super_glue.LevelAccessor from mod sable,pl:mixin:APP:travelerslib.mixins.json:world.LevelMixin from mod travelerslib,pl:mixin:APP:irons_spellbooks.mixins.json:LevelMixin from mod irons_spellbooks,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.Level.setBlock(Level.java:212) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithium.mixins.json:alloc.chunk_random.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.collisions.empty_space.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.accessors.LevelAccessor from mod lithium,pl:mixin:APP:lithium.mixins.json:util.block_entity_retrieval.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.data_storage.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.chunk_tickable.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.sleeping.LevelMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.inline_block_access.LevelMixin from mod lithium,pl:mixin:APP:lithium-neoforge.mixins.json:block.hopper.LevelMixin from mod lithium,pl:mixin:APP:flywheel.impl.mixins.json:LevelMixin from mod flywheel,pl:mixin:APP:yumi_mc_core.mixins.json:crash.LevelMixin from mod yumi_mc_core,pl:mixin:APP:common.voxy.mixins.json:minecraft.MixinWorld from mod voxy,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:WorldMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:LevelMixin from mod kubejs,pl:mixin:APP:sliceanddice.mixins.json:LevelMixin from mod sliceanddice,pl:mixin:APP:sable.mixins.json:entity.entity_sublevel_collision.LevelMixin from mod sable,pl:mixin:APP:sable.mixins.json:world_border.LevelMixin from mod sable,pl:mixin:APP:sable-neoforge.mixins.json:compatibility.create.super_glue.LevelAccessor from mod sable,pl:mixin:APP:travelerslib.mixins.json:world.LevelMixin from mod travelerslib,pl:mixin:APP:irons_spellbooks.mixins.json:LevelMixin from mod irons_spellbooks,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.chunk.LevelChunk.postProcessGeneration(LevelChunk.java:547) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithium.mixins.json:world.inline_block_access.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:collections.block_entity_tickers.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.world.block_entity_ticking.support_cache.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:util.chunk_status_tracking.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.block_entity_ticking.sleeping.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.combined_heightmap_update.LevelChunkMixin from mod lithium,pl:mixin:APP:lithium.mixins.json:world.game_events.dispatch.LevelChunkMixin from mod lithium,pl:mixin:APP:aeronautics.mixins.json:balloon.LevelChunkMixin from mod aeronautics,pl:mixin:APP:ohthetreesyoullgrow.mixins.json:chunk.MixinLevelChunk from mod ohthetreesyoullgrow,pl:mixin:APP:corgilib-common.mixins.json:chunk.MixinLevelChunk from mod corgilib,pl:mixin:APP:flywheel.impl.mixins.json:visualmanage.LevelChunkMixin from mod flywheel,pl:mixin:APP:lootr-common.mixins.json:ticker.MixinLevelChunk from mod lootr,pl:mixin:APP:fabric-lifecycle-events-v1.client.mixins.json:WorldChunkMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:copycats-common.mixins.json:foundation.copycat.migration.LevelChunkMixin from mod copycats,pl:mixin:APP:sable.mixins.json:plot.LevelChunkMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.lighting.LevelChunkMixin from mod sable,pl:mixin:APP:moonlight-common.mixins.json:LevelChunkMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ChunkMap.lambda$prepareTickingChunk$27(ChunkMap.java:678) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.release_protochunks.ChunkMapMixin from mod modernfix,pl:mixin:APP:lithostitched.mixins.json:common.ChunkMapMixin from mod lithostitched,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinChunkMap from mod lootr,pl:mixin:APP:railways-common.mixins.json:conductor_possession.CameraChunkTrackingMixin from mod railways,pl:mixin:APP:railways.mixins.json:ChunkMapAccessor from mod railways,pl:mixin:APP:fabric-networking-api-v1.mixins.json:accessor.ServerChunkLoadingManagerAccessor from mod fabric_networking_api_v1,pl:mixin:APP:sable.mixins.json:entity.server_entities_tick.ChunkMapMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.ChunkMapMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.serialization.ChunkMapMixin from mod sable,pl:mixin:APP:powergrid.mixins.json:ChunkMapAccessor from mod powergrid,pl:mixin:APP:powergrid-forge.mixins.json:ThreadedAnvilChunkStorageAccessor from mod powergrid,pl:mixin:APP:travelerslib.mixins.json:world.ChunkMapMixin from mod travelerslib,pl:mixin:APP:ars_nouveau.mixins.json:camera.ChunkMapMixin from mod ars_nouveau,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ChunkResult$Success.ifSuccess(ChunkResult.java:60) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:classloading,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ChunkMap.lambda$prepareTickingChunk$28(ChunkMap.java:677) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.release_protochunks.ChunkMapMixin from mod modernfix,pl:mixin:APP:lithostitched.mixins.json:common.ChunkMapMixin from mod lithostitched,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinChunkMap from mod lootr,pl:mixin:APP:railways-common.mixins.json:conductor_possession.CameraChunkTrackingMixin from mod railways,pl:mixin:APP:railways.mixins.json:ChunkMapAccessor from mod railways,pl:mixin:APP:fabric-networking-api-v1.mixins.json:accessor.ServerChunkLoadingManagerAccessor from mod fabric_networking_api_v1,pl:mixin:APP:sable.mixins.json:entity.server_entities_tick.ChunkMapMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.ChunkMapMixin from mod sable,pl:mixin:APP:sable.mixins.json:plot.serialization.ChunkMapMixin from mod sable,pl:mixin:APP:powergrid.mixins.json:ChunkMapAccessor from mod powergrid,pl:mixin:APP:powergrid-forge.mixins.json:ThreadedAnvilChunkStorageAccessor from mod powergrid,pl:mixin:APP:travelerslib.mixins.json:world.ChunkMapMixin from mod travelerslib,pl:mixin:APP:ars_nouveau.mixins.json:camera.ChunkMapMixin from mod ars_nouveau,pl:mixin:A,pl:connector_pre_launch:A}
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?] {}
+	... 16 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?] {re:mixin}
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?] {re:mixin}
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.doRunTask(ServerChunkCache.java:559) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:568) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:275) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.chunk_deadlock.ServerChunkCacheAccessor from mod modernfix,pl:mixin:APP:lithium.mixins.json:minimal_nonvanilla.spawning.ServerChunkCacheMixin from mod lithium,pl:mixin:APP:sable.mixins.json:level_accelerator.ServerChunkCacheAccessor from mod sable,pl:mixin:APP:sable.mixins.json:plot.ServerChunkCacheMixin from mod sable,pl:mixin:A,pl:connector_pre_launch:A}
+-- Dynamic Lighting --
+Details:
+	Description: This section contains information related to dynamic lighting, this may not be related to your crash.
+	Mode: fancy
+	Dynamic Light Sources: 0
+	Spatial Hash Occupancy: 0 / 1024
+Stacktrace:
+	at TRANSFORMER/lambdynlights_runtime@4.8.8+1.21.1/dev.lambdaurora.lambdynlights.LambDynLights.lambda$onInitializeClient$0(LambDynLights.java:129) ~[lambdynamiclights-4.8.8+1.21.1-neoforge.jar%23768!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/yumi_mc_core@1.0.0-beta.1+1.21.1/dev.yumi.mc.core.api.CrashReportEvents.lambda$static$0(CrashReportEvents.java:43) ~[yumi-mc-foundation-1.0.0-beta.1+1.21.1-mojmap.jar%23784!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.handler$ebp000$yumi_mc_core$yumi$onCrashReportCreate(CrashReport.java:527) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:mixin:APP:yumi_mc_core.mixins.json:crash.CrashReportMixin from mod yumi_mc_core,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.getDetails(CrashReport.java) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:mixin:APP:yumi_mc_core.mixins.json:crash.CrashReportMixin from mod yumi_mc_core,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.getFriendlyReport(CrashReport.java:110) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:mixin:APP:yumi_mc_core.mixins.json:crash.CrashReportMixin from mod yumi_mc_core,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.saveToFile(CrashReport.java:133) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:mixin:APP:yumi_mc_core.mixins.json:crash.CrashReportMixin from mod yumi_mc_core,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.saveToFile(CrashReport.java:146) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:mixin:APP:yumi_mc_core.mixins.json:crash.CrashReportMixin from mod yumi_mc_core,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:731) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[client-1.21.1-20240808.144430-srg.jar%23381!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:core.MinecraftServerMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.dedicated_reload_executor.MinecraftServerMixin from mod modernfix,pl:mixin:APP:veil.network.mixins.json:NetworkMinecraftServerMixin from mod veil,pl:mixin:APP:veil.scheduler.mixins.json:MinecraftServerMixin from mod veil,pl:mixin:APP:surveyor.mixins.json:MixinMinecraftServer from mod surveyor,pl:mixin:APP:ponder-common.mixins.json:accessor.MinecraftServerAccessor from mod ponder,pl:mixin:APP:lootr-common.mixins.json:accessor.AccessorMixinMinecraftServer from mod lootr,pl:mixin:APP:fabric-message-api-v1.mixins.json:MinecraftServerMixin from mod fabric_message_api_v1,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:MinecraftServerMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:kubejs.mixins.json:MinecraftServerMixin from mod kubejs,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:MinecraftServerMixin from mod fabric_resource_loader_v0,pl:mixin:APP:sable.mixins.json:udp.MinecraftServerMixin from mod sable,pl:mixin:APP:alternate-current.mixins.json:MinecraftServerMixin from mod alternate_current,pl:mixin:APP:blueprint.mixins.json:MinecraftServerMixin from mod blueprint,pl:mixin:APP:moonlight.mixins.json:MinecraftServerMixin from mod moonlight,pl:mixin:A,pl:connector_pre_launch:A}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {re:mixin}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 21.0.7, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 1425757512 bytes (1359 MiB) / 5280628736 bytes (5036 MiB) up to 6442450944 bytes (6144 MiB)
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 7600X 6-Core Processor             
+	Identifier: AuthenticAMD Family 25 Model 97 Stepping 2
+	Microarchitecture: Zen 3
+	Frequency (GHz): 4.70
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Graphics card #0 name: AMD Radeon(TM) Graphics
+	Graphics card #0 vendor: Advanced Micro Devices, Inc.
+	Graphics card #0 VRAM (MiB): 512.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 31.0.24002.92
+	Graphics card #1 name: NVIDIA GeForce RTX 4070 Ti
+	Graphics card #1 vendor: NVIDIA
+	Graphics card #1 VRAM (MiB): 12282.00
+	Graphics card #1 deviceId: VideoController2
+	Graphics card #1 versionInfo: 32.0.15.9621
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 4.80
+	Memory slot #0 type: Unknown
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 4.80
+	Memory slot #1 type: Unknown
+	Virtual memory max (MiB): 45640.95
+	Virtual memory used (MiB): 32903.84
+	Swap memory total (MiB): 13703.87
+	Swap memory used (MiB): 118.74
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 679872.25, total: 973626.13
+	Space in storage for workdir (MiB): available: 679872.25, total: 973626.13
+	JVM Flags: 3 total; -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xms512m -Xmx6144m
+	Loaded Shaderpack: (off)
+	Yumi MC Core: 1.0.0-beta.1+1.21.1
+	Mods: 
+		aeronautics: Create Aeronautics v1.2.1
+		aeronautics_bundled: Create Aeronautics v1.2.1
+		alshanex_familiars: Alshanex's Familiars Mod v1.21.1_v4.0
+		alternate_current: Alternate Current v1.9.0
+		ambiance: Ambiance v1.1.0
+		ambientsounds: AmbientSounds v6.3.8
+		analogleverdrag: Analog Lever Drag Control v0.9.85
+		antique_atlas: Antique Atlas v3.1.2+1.21
+		apotheosis: Apotheosis v8.5.2
+		apothic_attributes: Apothic Attributes v2.9.1
+		apothic_enchanting: Apothic Enchanting v1.5.2
+		apothic_spawners: Apothic Spawners v1.3.4
+		apothsiscreate: apothsiscreate v1.0.0
+		appleskin: AppleSkin v3.0.9+mc1.21
+		aquaculture: Aquaculture 2 v2.7.21
+		aquaculturedelight: Aquaculture Delight v1.2.0
+		arcaneessenceblock: ArcaneEssenceBlock v1.0.0
+		architectury: Architectury v13.0.8
+		ars_creo: Ars Creo v5.2.0
+		ars_nouveau: Ars Nouveau v5.11.4
+		artifacts: Artifacts v13.2.1
+		athena: Athena v4.0.6
+		axiom: Axiom v5.4.2
+		azurelib: AzureLib v3.1.8
+		bellsandwhistles: Create: Bells & Whistles v0.4.7-1.21.1
+		betteradvancedtooltips: Better Advanced Tooltips v2101.1.0-build.1
+		betteradvancements: Better Advancements v0.4.3.21
+		betterarcheology: Better Archeology v1.21.1-1.3.4
+		betterf3: BetterF3 v11.0.3
+		betterskies: Better Skies v1.0.2
+		biome_replacer: Biome Replacer v2.2-hippo
+		biomeswevegone: Oh The Biomes We've Gone v2.5.5
+		bits_n_bobs: Create Bits 'n' Bobs v0.0.44
+		blazinghot: Create: Blazing Hot v0.7.4+neoforge-mc1.21.1
+		blueprint: Blueprint v8.1.0
+		bookshelf: Bookshelf v21.1.81
+		bountifulfares: Bountiful Fares v3.0.8
+		carryon: Carry On v2.2.4
+		chefsdelight: Chefs Delight v1.0.5
+		chimes: Chimes v2.1.1
+		chipped: Chipped v4.0.2
+		chunky: Chunky v1.4.23
+		cloth_config: Cloth Config v15 API v15.0.140
+		cmparallelpipes: Create More: Parallel Pipes v2.0.2
+		cnb: Creatures and Beasts: Unofficial Port v1.7.8
+		com_moulberry_axiomclientapi: axiomclientapi v1.0.64
+		comforts: Comforts v9.0.5+1.21.1
+		commonnetworking: Common Networking v1.0.16-1.21
+		conditional_mixin: conditional mixin v0.6.4
+		configuration: Configuration v3.1.1
+		connector: Sinytra Connector v2.0.0-beta.14+1.21.1
+		continuity: Continuity v3.0.0+1.21.neoforge
+		controlling: Controlling v19.0.5
+		coolrain: Cool Rain v1.0.1
+		copycats: Create: Copycats+ v3.0.4+mc.1.21.1-neoforge
+		corgilib: CorgiLib v5.0.0.9
+		create: Create v6.0.10
+		create_deep_dark: Create: Deep Dark v3.0.2
+		create_double_ore: Create Ore Doubling v1.0.3
+		create_dragons_plus: Create: Dragons Plus v1.10.1
+		create_easy_structures: Create: Easy Structures v0.2
+		create_enchantment_industry: Create: Enchantment Industry v2.3.1
+		create_integrated_farming: Create: Integrated Farming v1.2.2
+		create_oxidized: Create: Oxidized v0.1.3
+		create_sky_village: Create: Sky Village v0.0.38
+		create_structures_arise: Create: Structures Arise v175.48.47
+		create_ultimate_factory: Create: Ultimate Factory v2.2.4
+		create_wizardry: Create: Wizardry v1.21.1-0.4.2
+		createcasing: Create Encased v1.8-ht2
+		createdeco: Create Deco v2.1.3
+		createdieselgenerators: Create Diesel Generators v1.21.1-1.3.11
+		createmoregirder: Create: More Girder v2.0.1
+		createoreexcavation: Create Ore Excavation v1.6.8
+		createpropulsion: Create Propulsion: Simulated v1.1.3
+		creativecore: CreativeCore v2.13.38
+		crittersandcompanions: Critters and Companions v1.21.1-2.3.4
+		cubes_without_borders: Cubes Without Borders v3.0.0+mc1.21
+		curios: Curios API v9.5.1+1.21.1
+		diagonalblocks: Diagonal Blocks v21.1.2
+		diagonalfences: Diagonal Fences v21.1.1
+		diagonalwalls: Diagonal Walls v21.1.2
+		diagonalwindows: Diagonal Windows v21.1.1
+		dndecor: Design n' Decor v2.1.0
+		dndesires: Create: Dreams n' Desires v2.3a-BETA
+		e4mc: e4mc v6.1.0
+		eg_particle_interactions: Particle Interactions v0.4.1
+		enchdesc: EnchantmentDescriptions v21.1.9
+		endersdelight: Ender's Delight v1.3.0
+		entity_model_features: Entity Model Features v3.2.4
+		entity_texture_features: Entity Texture Features v7.1
+		entityculling: EntityCulling v1.10.2
+		expandability: ExpandAbility v12.0.0
+		expandeddelight: Expanded Delight v0.1.4
+		fabric_api: Forgified Fabric API v0.116.7+2.2.4+1.21.1
+		fabric_api_base: Forgified Fabric API Base v0.4.42+d1308ded19
+		fabric_api_lookup_api_v1: Forgified Fabric API Lookup API (v1) v1.6.71+c290471319
+		fabric_biome_api_v1: Forgified Fabric Biome API (v1) v13.0.31+1e62d33c19
+		fabric_block_api_v1: Forgified Fabric Block API (v1) v1.1.0+b0c22bb819
+		fabric_block_view_api_v2: Forgified Fabric BlockView API (v2) v1.0.11+e9036fd419
+		fabric_blockrenderlayer_v1: Forgified Fabric BlockRenderLayer Registration (v1) v1.1.52+c290471319
+		fabric_client_tags_api_v1: Forgified Fabric Client Tags v1.1.15+e053909619
+		fabric_command_api_v2: Forgified Fabric Command API (v2) v2.2.28+36d727be19
+		fabric_content_registries_v0: Forgified Fabric Content Registries (v0) v8.0.19+5e0d320019
+		fabric_convention_tags_v1: Forgified Fabric Convention Tags v2.1.5+7f945d5b19
+		fabric_convention_tags_v2: Forgified Fabric Convention Tags (v2) v2.11.1+87e5848019
+		fabric_data_attachment_api_v1: Forgified Fabric Data Attachment API (v1) v1.4.5+26d408aa19
+		fabric_data_generation_api_v1: Forgified Fabric Data Generation API (v1) v20.2.34+a4c3605619
+		fabric_entity_events_v1: Forgified Fabric Entity Events (v1) v1.8.0+5ede667619
+		fabric_events_interaction_v0: Forgified Fabric Events Interaction (v0) v0.7.13+86e0887119
+		fabric_game_rule_api_v1: Forgified Fabric Game Rule API (v1) v1.0.53+36d727be19
+		fabric_gametest_api_v1: Forgified Fabric Game Test API (v1) v2.0.5+29f188ce19
+		fabric_item_api_v1: Forgified Fabric Item API (v1) v11.2.0+0c57911319
+		fabric_item_group_api_v1: Forgified Fabric Item Group API (v1) v4.1.7+e324903319
+		fabric_key_binding_api_v1: Forgified Fabric Key Binding API (v1) v1.0.47+62cc7ce119
+		fabric_lifecycle_events_v1: Forgified Fabric Lifecycle Events (v1) v2.6.0+e40d8add19
+		fabric_loot_api_v2: Forgified Fabric Loot API (v2) v3.0.15+a3ee712d19
+		fabric_loot_api_v3: Forgified Fabric Loot API (v3) v1.0.3+333dfad919
+		fabric_message_api_v1: Forgified Fabric Message API (v1) v6.0.14+6a754fce19
+		fabric_model_loading_api_v1: Forgified Fabric Model Loading API (v1) v2.1.0+6e8f52c719
+		fabric_networking_api_v1: Forgified Fabric Networking API (v1) v4.3.0+30a980d919
+		fabric_object_builder_api_v1: Forgified Fabric Object Builder API (v1) v15.2.1+cc242efd19
+		fabric_particles_v1: Forgified Fabric Particles (v1) v4.0.2+824f924c19
+		fabric_recipe_api_v1: Forgified Fabric Recipe API (v1) v5.0.15+59440bcc19
+		fabric_registry_sync_v0: Forgified Fabric Registry Sync (v0) v5.3.1+f9aace1619
+		fabric_renderer_api_v1: Forgified Fabric Renderer API (v1) v3.4.1+9125b6dc19
+		fabric_renderer_indigo: Forgified Fabric Renderer - Indigo v1.7.1+9125b6dc19
+		fabric_rendering_data_attachment_v1: Forgified Fabric Rendering Data Attachment (v1) v0.3.49+73761d2e19
+		fabric_rendering_fluids_v1: Forgified Fabric Rendering Fluids (v1) v3.1.6+a51883b219
+		fabric_rendering_v1: Forgified Fabric Rendering (v1) v5.1.0+1a09bd5a19
+		fabric_resource_conditions_api_v1: Forgified Fabric Resource Conditions API (v1) v4.3.0+5bdd099819
+		fabric_resource_loader_v0: Forgified Fabric Resource Loader (v0) v1.3.1+4ea8954419
+		fabric_screen_api_v1: Forgified Fabric Screen API (v1) v2.0.25+0ae1214819
+		fabric_screen_handler_api_v1: Forgified Fabric Screen Handler API (v1) v1.3.90+8dbc56dd19
+		fabric_sound_api_v1: Forgified Fabric Sound API (v1) v1.0.23+10b84f8419
+		fabric_transfer_api_v1: Forgified Fabric Transfer API (v1) v5.4.3+a25cb45619
+		fabric_transitive_access_wideners_v1: Forgified Fabric Transitive Access Wideners (v1) v6.2.0+6c854b6f19
+		familiarslib: FamiliarsLib v1.21.1-1.7
+		fancymenu: FancyMenu v3.9.1
+		farmersdelight: Farmer's Delight v1.3.2
+		ferritecore: Ferrite Core v7.0.3
+		flywheel: Flywheel v1.0.6
+		forgified_fabric_api: Forgified Fabric API (dummy) v0.116.7+2.2.4+1.21.1
+		freecam: Freecam v1.3.0+mc1.21
+		ftblibrary: FTB Library v2101.1.31
+		ftbquests: FTB Quests v2101.1.24
+		ftbteams: FTB Teams v2101.1.10
+		ftbxmodcompat: FTB XMod Compat v21.1.8
+		fusion: Fusion v1.2.12
+		fzzy_config: Fzzy Config v0.7.6+1.21+neoforge
+		geckolib: GeckoLib 4 v4.8.4
+		ghosts: Ghosts v1.3.3
+		handcrafted: Handcrafted v4.0.3
+		hybrid_aquatic: Hybrid Aquatic v1.5.5
+		immediatelyfast: ImmediatelyFast v1.6.10+1.21.1
+		immersive_paintings: Immersive Paintings v0.7.6
+		immersivewind: Immersive Winds v0.9
+		infiniverse: Infiniverse v2.0.1.0
+		interiors: Create: Interiors v0.6.1
+		iris: Iris v1.8.12-snapshot+mc1.21.1-local
+		irons_lib: Iron's Lib v1.21.1-1.0.2
+		irons_spellbooks: Iron's Spells 'n Spellbooks v1.21.1-3.15.6
+		irons_spells_js: Iron's Spellbooks KubeJS v4.0.3
+		jade: Jade v15.10.5+neoforge
+		jadeaddons: Jade Addons v6.1.0+neoforge
+		jei: Just Enough Items v19.27.0.340
+		jeresources: Just Enough Resources v1.6.0.17
+		jurassicsaga: JurassicSaga v0.1.11.1
+		kiwi: Kiwi Library v15.8.3+neoforge
+		konkrete: Konkrete v1.9.9
+		kotlinforforge: Kotlin For Forge v5.11.0
+		kubejs: KubeJS v2101.7.2-build.368
+		kubejs_create: KubeJS Create v2101.3.1-build.18
+		kubejsdelight: KubeJSDelight v1.1.4
+		lambdynlights: LambDynamicLights v4.8.8+1.21.1
+		lambdynlights_api: LambDynamicLights (API) v4.8.8+1.21.1
+		lambdynlights_runtime: LambDynamicLights (Runtime) v4.8.8+1.21.1
+		lattice: Lattice v1.3.0
+		lithium: Lithium v0.15.3+mc1.21.1
+		lithostitched: Lithostitched v1.7.6
+		loot_journal: Loot Journal v4.0.1
+		lootr: Lootr v1.21.1-1.11.37.120
+		melody: Melody v1.0.10
+		minecraft: Minecraft v1.21.1
+		mod_menu: Mod Menu (NeoForge Edition) v1.0.2
+		modernfix: ModernFix v5.27.7+mc1.21.1
+		moogs_structures: Moog's Structure Lib v2.0.2
+		moonlight: Moonlight Lib v1.21.1-3.0.9
+		mousetweaks: Mouse Tweaks v2.26.1
+		mr_diabolical_islands: Diabolical Islands v1.0.0
+		mr_lukis_ancientcities: Luki's Ancient Cities v1-v1.2
+		mr_lukis_crazychambers: Luki's Crazy Chambers v1.0.3
+		mr_lukis_grandcapitals: Luki's Grand Capitals v1.1.3
+		mr_lukis_strongholds: Luki's Strongholds v1-v1.0
+		mr_lukis_woodlandmansions: Luki's Woodland Mansions v1-v1.0
+		mss: MoogsSoaringStructures v2.1.0
+		mvs: MoogsVoyagerStructures v5.0.10
+		mynethersdelight: My Nether's Delight v1.10.2
+		naturescompass: Nature's Compass v1.21.1-3.4.0-neoforge
+		neoforge: NeoForge v21.1.228
+		nexuslib: NexusLib v1.1.4
+		notenoughanimations: NotEnoughAnimations v1.12.3
+		nuggets: Nuggets v1.1.0.48
+		octolib: OctoLib v0.6.2
+		offroad: Create Offroad v1.2.1
+		ohthetreesyoullgrow: Oh The Trees You'll Grow v5.3.2
+		particlerain: Particle Rain v4.0.0-beta.10
+		placebo: Placebo v9.9.1
+		placeholder_api: Placeholder API Neoforge v2.4.1+1.21
+		playeranimator: Player Animator v2.0.4+1.21.1
+		ponder: Ponder v1.0.82+mc1.21.1
+		ponderjs: PonderJS v1.21.1-2.4.0
+		powergrid: Create: Power Grid v0.5.5.1
+		prickle: PrickleMC v21.1.11
+		pride: Pride Lib v1.2.4+1.21.1
+		probejs: ProbeJS v8.0.2
+		puzzleslib: Puzzles Lib v21.1.39
+		railways: Create: Steam 'n' Rails 1.21.1 v0.2.0+neoforge-mc1.21.1
+		realmrpg_balloons: [NoCube's] Realm RPG: Treasure Balloons v1.0.0
+		realmrpg_skeletons: Realm RPG: Fallen Adventurers v1.1.0
+		relics: Relics v0.12.4
+		reliquified_artifacts: reliquified_artifacts v1.0.6
+		reliquified_irons_spells_and_spellbooks: Reliquified Iron's Spells 'n Spellbooks v0.2.5
+		resourcefulconfig: Resourcefulconfig v3.0.11
+		resourcefullib: Resourceful Lib v3.0.12
+		rhino: Rhino v2101.2.7-build.81
+		ribbits: Ribbits v1.21.1-NeoForge-4.1.6
+		sable: Sable v1.2.2
+		sablecompanion: Sable Companion v1.6.0
+		searchables: Searchables v1.0.2
+		simulated: Create Simulated v1.2.1
+		skinlayers3d: 3d-Skin-Layers v1.11.1
+		sky_archipelago: Sky Archipelago v1.3.3
+		sky_whale_ship: Sky Whale Ship v1.0.3
+		skyvillages: Sky Villages v1.0.6
+		sliceanddice: Create Slice & Dice v4.2.4
+		snowrealmagic: Snow! Real Magic! v12.2.1+neoforge
+		sodium: Sodium v0.6.13+mc1.21.1
+		sodium_extra: Sodium Extra v0.6.0+mc1.21.1
+		sophisticatedbackpacks: Sophisticated Backpacks v3.25.45
+		sophisticatedbackpackscreateintegration: Sophisticated Backpacks Create Integration v0.1.5
+		sophisticatedcore: Sophisticated Core v1.4.39
+		spectrelib: SpectreLib v0.17.2+1.21
+		spruceui: SpruceUI v6.2.5+1.21.1
+		spyglass_improvements: Spyglass Improvements v1.5.7
+		subtle_effects: Subtle Effects v1.14.3
+		supplementaries: Supplementaries v1.21.1-3.6.4
+		surveyor: Surveyor Map Framework v1.2.4+1.21
+		terrablender: TerraBlender v4.1.0.8
+		terralith: Terralith v2.5.8
+		transition: TRansition v1.0.19
+		travelerslib: Travelers Lib v0.5.6
+		trender: TRender v1.0.13
+		trimeffects: TrimsEffects v2.1.1
+		upgrade_aquatic: Upgrade Aquatic v7.0.1
+		vc_gliders: Gliders v1.1.8
+		veil: Veil v4.0.0
+		voxy: Voxy v0.2.14-alpha
+		wan_ancient_beasts: Wan's Ancient Beasts v1.3.2
+		waterdripsound: Drip Sounds v0.5.2
+		yet_another_config_lib_v3: YetAnotherConfigLib v3.8.2+1.21.1-neoforge
+		yumi_mc_core: Yumi Minecraft Libraries: Foundation v1.0.0-beta.1+1.21.1
+		yungsapi: YUNG's API v1.21.1-NeoForge-5.1.6
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Advisory_Tuna'/38, l='ServerLevel[Create: New World]', x=-16.50, y=69.00, z=106.50]]
+	Active Data Packs: create:dynamic_data, vanilla, mod_data, mod/sodium, mod/sodium_extra, mod/createdeco (incompatible), mod/playeranimator, mod/fabric_rendering_fluids_v1, mod/subtle_effects, mod/aeronautics_bundled, mod/createmoregirder, mod/fabric_convention_tags_v1, mod/neoforge, mod/modernfix (incompatible), mod/fabric_block_view_api_v2, mod/fabric_convention_tags_v2, mod/fabric_command_api_v2, mod/yungsapi (incompatible), mod/iris, mod/veil (incompatible), mod/surveyor, mod/createdieselgenerators (incompatible), mod/snowrealmagic (incompatible), mod/fabric_screen_api_v1, mod/prickle (incompatible), mod/jeresources (incompatible), mod/antique_atlas, mod/cloth_config (incompatible), mod/supplementaries, mod/biome_replacer, mod/athena, mod/create_oxidized, mod/handcrafted, mod/eg_particle_interactions, mod/fabric_game_rule_api_v1, mod/chefsdelight, mod/irons_spells_js, mod/loot_journal (incompatible), mod/mr_lukis_crazychambers, mod/resourcefulconfig, mod/searchables (incompatible), mod/fabric_entity_events_v1, mod/e4mc (incompatible), mod/chimes (incompatible), mod/conditional_mixin (incompatible), mod/apothic_enchanting, mod/transition (incompatible), mod/fabric_rendering_data_attachment_v1, mod/jadeaddons (incompatible), mod/ghosts (incompatible), mod/infiniverse, mod/fabric_client_tags_api_v1, mod/waterdripsound, mod/kiwi (incompatible), mod/bellsandwhistles (incompatible), mod/mr_diabolical_islands, mod/bits_n_bobs, mod/fabric_model_loading_api_v1, mod/jei (incompatible), mod/lithostitched, mod/irons_lib, mod/lithium, mod/aeronautics (incompatible), mod/fabric_screen_handler_api_v1, mod/fabric_rendering_v1, mod/fabric_renderer_indigo, mod/naturescompass (incompatible), mod/blazinghot (incompatible), mod/create_wizardry, mod/analogleverdrag (incompatible), mod/fusion, mod/fabric_particles_v1, mod/sophisticatedbackpackscreateintegration (incompatible), mod/offroad (incompatible), mod/aquaculturedelight, mod/create_deep_dark, mod/realmrpg_balloons, mod/realmrpg_skeletons, mod/create_easy_structures, mod/apothsiscreate, mod/terrablender (incompatible), mod/fabric_api_base, mod/mousetweaks (incompatible), mod/createoreexcavation (incompatible), mod/cubes_without_borders (incompatible), mod/ambiance (incompatible), mod/ohthetreesyoullgrow (incompatible), mod/bountifulfares, mod/fabric_block_api_v1, mod/spectrelib (incompatible), mod/corgilib (incompatible), mod/fabric_resource_conditions_api_v1, mod/kotlinforforge (incompatible), mod/com_moulberry_axiomclientapi, mod/notenoughanimations (incompatible), mod/flywheel (incompatible), mod/ponder (incompatible), mod/sablecompanion, mod/fabric_item_group_api_v1, mod/entityculling (incompatible), mod/yumi_mc_core, mod/fabric_registry_sync_v0, mod/immediatelyfast (incompatible), mod/continuity, mod/lambdynlights_api, mod/appleskin (incompatible), mod/fabric_recipe_api_v1, mod/lootr, mod/fabric_object_builder_api_v1, mod/puzzleslib (incompatible), mod/aquaculture (incompatible), mod/fabric_sound_api_v1, mod/hybrid_aquatic (incompatible), mod/fabric_message_api_v1, mod/lattice, mod/betterskies, mod/mr_lukis_ancientcities, mod/familiarslib, mod/arcaneessenceblock, mod/fabric_renderer_api_v1, mod/fabric_item_api_v1, mod/placeholder_api, mod/sophisticatedcore (incompatible), mod/sky_whale_ship, mod/controlling (incompatible), mod/placebo, mod/apothic_attributes, mod/fabric_data_attachment_api_v1, mod/lambdynlights, mod/nexuslib (incompatible), mod/coolrain, mod/bookshelf (incompatible), mod/sophisticatedbackpacks (incompatible), mod/simulated (incompatible), mod/relics (incompatible), mod/nuggets (incompatible), mod/railways (incompatible), mod/carryon (incompatible), mod/melody (incompatible), mod/connector, mod/mod_menu, mod/fzzy_config, mod/fabric_api,forgified_fabric_api, mod/pride, mod/fabric_content_registries_v0, mod/konkrete (incompatible), mod/diagonalwalls (incompatible), mod/diagonalblocks (incompatible), mod/chipped, mod/farmersdelight, mod/mynethersdelight (incompatible), mod/entity_model_features (incompatible), mod/mr_lukis_strongholds, mod/entity_texture_features (incompatible), mod/ambientsounds (incompatible), mod/cmparallelpipes (incompatible), mod/fabric_api_lookup_api_v1, mod/endersdelight, mod/create_ultimate_factory, mod/chunky (incompatible), mod/voxy, mod/diagonalwindows (incompatible), mod/cnb, mod/geckolib, mod/crittersandcompanions (incompatible), mod/trimeffects (incompatible), mod/spyglass_improvements (incompatible), mod/curios (incompatible), mod/ars_nouveau (incompatible), mod/reliquified_irons_spells_and_spellbooks (incompatible), mod/resourcefullib, mod/create_sky_village, mod/architectury (incompatible), mod/ftblibrary (incompatible), mod/skyvillages, mod/ftbteams (incompatible), mod/ftbquests (incompatible), mod/fabric_loot_api_v2, mod/lambdynlights_runtime, mod/fabric_loot_api_v3, mod/moogs_structures (incompatible), mod/fabric_networking_api_v1, mod/probejs (incompatible), mod/fabric_lifecycle_events_v1, mod/fabric_key_binding_api_v1, mod/betteradvancements (incompatible), mod/fabric_transfer_api_v1, mod/rhino, mod/kubejs, mod/createcasing (incompatible), mod/ftbxmodcompat (incompatible), mod/kubejsdelight (incompatible), mod/octolib, mod/mss, mod/copycats (incompatible), mod/biomeswevegone, mod/particlerain (incompatible), mod/commonnetworking (incompatible), mod/vc_gliders (incompatible), mod/fabric_resource_loader_v0, mod/trender (incompatible), mod/ponderjs (incompatible), mod/create (incompatible), mod/create_integrated_farming, mod/dndecor (incompatible), mod/sliceanddice, mod/dndesires, mod/sable, mod/kubejs_create, mod/createpropulsion (incompatible), mod/interiors (incompatible), mod/ars_creo (incompatible), mod/create_double_ore, mod/create_dragons_plus, mod/comforts (incompatible), mod/artifacts, mod/reliquified_artifacts (incompatible), mod/alternate_current, mod/powergrid (incompatible), mod/mr_lukis_grandcapitals, mod/immersivewind, mod/terralith, mod/blueprint (incompatible), mod/upgrade_aquatic (incompatible), mod/azurelib (incompatible), mod/travelerslib (incompatible), mod/skinlayers3d (incompatible), mod/fabric_transitive_access_wideners_v1, mod/sky_archipelago, mod/enchdesc (incompatible), mod/moonlight, mod/apothic_spawners, mod/apotheosis, mod/configuration (incompatible), mod/fabric_blockrenderlayer_v1, mod/jade (incompatible), mod/creativecore (incompatible), mod/ribbits (incompatible), mod/expandeddelight (incompatible), mod/fabric_gametest_api_v1, mod/spruceui, mod/irons_spellbooks (incompatible), mod/alshanex_familiars, mod/immersive_paintings (incompatible), mod/diagonalfences (incompatible), mod/freecam (incompatible), mod/betterarcheology, mod/fabric_biome_api_v1, mod/fancymenu (incompatible), mod/betteradvancedtooltips, mod/mvs, mod/ferritecore (incompatible), mod/yet_another_config_lib_v3 (incompatible), mod/betterf3 (incompatible), mod/mr_lukis_woodlandmansions, mod/expandability, mod/wan_ancient_beasts, mod/create_enchantment_industry, mod/create_structures_arise, mod/fabric_data_generation_api_v1, mod/jurassicsaga (incompatible), mod/fabric_events_interaction_v0, mod/axiom, fabric, supplementaries:generated_pack, bountifulfares:farmersdelight_dat, railways:phantom_track_override, create_dragons_plus:runtime
+	Available Data Packs: bundle, trade_rebalance, vanilla, fabric, mod/aeronautics (incompatible), mod/aeronautics_bundled, mod/alshanex_familiars, mod/alternate_current, mod/ambiance (incompatible), mod/ambientsounds (incompatible), mod/analogleverdrag (incompatible), mod/antique_atlas, mod/apotheosis, mod/apothic_attributes, mod/apothic_enchanting, mod/apothic_spawners, mod/apothsiscreate, mod/appleskin (incompatible), mod/aquaculture (incompatible), mod/aquaculturedelight, mod/arcaneessenceblock, mod/architectury (incompatible), mod/ars_creo (incompatible), mod/ars_nouveau (incompatible), mod/artifacts, mod/athena, mod/axiom, mod/azurelib (incompatible), mod/bellsandwhistles (incompatible), mod/betteradvancedtooltips, mod/betteradvancements (incompatible), mod/betterarcheology, mod/betterf3 (incompatible), mod/betterskies, mod/biome_replacer, mod/biomeswevegone, mod/bits_n_bobs, mod/blazinghot (incompatible), mod/blueprint (incompatible), mod/bookshelf (incompatible), mod/bountifulfares, mod/carryon (incompatible), mod/chefsdelight, mod/chimes (incompatible), mod/chipped, mod/chunky (incompatible), mod/cloth_config (incompatible), mod/cmparallelpipes (incompatible), mod/cnb, mod/com_moulberry_axiomclientapi, mod/comforts (incompatible), mod/commonnetworking (incompatible), mod/conditional_mixin (incompatible), mod/configuration (incompatible), mod/connector, mod/continuity, mod/controlling (incompatible), mod/coolrain, mod/copycats (incompatible), mod/corgilib (incompatible), mod/create (incompatible), mod/create_deep_dark, mod/create_double_ore, mod/create_dragons_plus, mod/create_easy_structures, mod/create_enchantment_industry, mod/create_integrated_farming, mod/create_oxidized, mod/create_sky_village, mod/create_structures_arise, mod/create_ultimate_factory, mod/create_wizardry, mod/createcasing (incompatible), mod/createdeco (incompatible), mod/createdieselgenerators (incompatible), mod/createmoregirder, mod/createoreexcavation (incompatible), mod/createpropulsion (incompatible), mod/creativecore (incompatible), mod/crittersandcompanions (incompatible), mod/cubes_without_borders (incompatible), mod/curios (incompatible), mod/diagonalblocks (incompatible), mod/diagonalfences (incompatible), mod/diagonalwalls (incompatible), mod/diagonalwindows (incompatible), mod/dndecor (incompatible), mod/dndesires, mod/e4mc (incompatible), mod/eg_particle_interactions, mod/enchdesc (incompatible), mod/endersdelight, mod/entity_model_features (incompatible), mod/entity_texture_features (incompatible), mod/entityculling (incompatible), mod/expandability, mod/expandeddelight (incompatible), mod/fabric_api,forgified_fabric_api, mod/fabric_api_base, mod/fabric_api_lookup_api_v1, mod/fabric_biome_api_v1, mod/fabric_block_api_v1, mod/fabric_block_view_api_v2, mod/fabric_blockrenderlayer_v1, mod/fabric_client_tags_api_v1, mod/fabric_command_api_v2, mod/fabric_content_registries_v0, mod/fabric_convention_tags_v1, mod/fabric_convention_tags_v2, mod/fabric_data_attachment_api_v1, mod/fabric_data_generation_api_v1, mod/fabric_entity_events_v1, mod/fabric_events_interaction_v0, mod/fabric_game_rule_api_v1, mod/fabric_gametest_api_v1, mod/fabric_item_api_v1, mod/fabric_item_group_api_v1, mod/fabric_key_binding_api_v1, mod/fabric_lifecycle_events_v1, mod/fabric_loot_api_v2, mod/fabric_loot_api_v3, mod/fabric_message_api_v1, mod/fabric_model_loading_api_v1, mod/fabric_networking_api_v1, mod/fabric_object_builder_api_v1, mod/fabric_particles_v1, mod/fabric_recipe_api_v1, mod/fabric_registry_sync_v0, mod/fabric_renderer_api_v1, mod/fabric_renderer_indigo, mod/fabric_rendering_data_attachment_v1, mod/fabric_rendering_fluids_v1, mod/fabric_rendering_v1, mod/fabric_resource_conditions_api_v1, mod/fabric_resource_loader_v0, mod/fabric_screen_api_v1, mod/fabric_screen_handler_api_v1, mod/fabric_sound_api_v1, mod/fabric_transfer_api_v1, mod/fabric_transitive_access_wideners_v1, mod/familiarslib, mod/fancymenu (incompatible), mod/farmersdelight, mod/ferritecore (incompatible), mod/flywheel (incompatible), mod/freecam (incompatible), mod/ftblibrary (incompatible), mod/ftbquests (incompatible), mod/ftbteams (incompatible), mod/ftbxmodcompat (incompatible), mod/fusion, mod/fzzy_config, mod/geckolib, mod/ghosts (incompatible), mod/handcrafted, mod/hybrid_aquatic (incompatible), mod/immediatelyfast (incompatible), mod/immersive_paintings (incompatible), mod/immersivewind, mod/infiniverse, mod/interiors (incompatible), mod/iris, mod/irons_lib, mod/irons_spellbooks (incompatible), mod/irons_spells_js, mod/jade (incompatible), mod/jadeaddons (incompatible), mod/jei (incompatible), mod/jeresources (incompatible), mod/jurassicsaga (incompatible), mod/kiwi (incompatible), mod/konkrete (incompatible), mod/kotlinforforge (incompatible), mod/kubejs, mod/kubejs_create, mod/kubejsdelight (incompatible), mod/lambdynlights, mod/lambdynlights_api, mod/lambdynlights_runtime, mod/lattice, mod/lithium, mod/lithostitched, mod/loot_journal (incompatible), mod/lootr, mod/melody (incompatible), mod/mod_menu, mod/modernfix (incompatible), mod/moogs_structures (incompatible), mod/moonlight, mod/mousetweaks (incompatible), mod/mr_diabolical_islands, mod/mr_lukis_ancientcities, mod/mr_lukis_crazychambers, mod/mr_lukis_grandcapitals, mod/mr_lukis_strongholds, mod/mr_lukis_woodlandmansions, mod/mss, mod/mvs, mod/mynethersdelight (incompatible), mod/naturescompass (incompatible), mod/neoforge, mod/nexuslib (incompatible), mod/notenoughanimations (incompatible), mod/nuggets (incompatible), mod/octolib, mod/offroad (incompatible), mod/ohthetreesyoullgrow (incompatible), mod/particlerain (incompatible), mod/placebo, mod/placeholder_api, mod/playeranimator, mod/ponder (incompatible), mod/ponderjs (incompatible), mod/powergrid (incompatible), mod/prickle (incompatible), mod/pride, mod/probejs (incompatible), mod/puzzleslib (incompatible), mod/railways (incompatible), mod/realmrpg_balloons, mod/realmrpg_skeletons, mod/relics (incompatible), mod/reliquified_artifacts (incompatible), mod/reliquified_irons_spells_and_spellbooks (incompatible), mod/resourcefulconfig, mod/resourcefullib, mod/rhino, mod/ribbits (incompatible), mod/sable, mod/sablecompanion, mod/searchables (incompatible), mod/simulated (incompatible), mod/skinlayers3d (incompatible), mod/sky_archipelago, mod/sky_whale_ship, mod/skyvillages, mod/sliceanddice, mod/snowrealmagic (incompatible), mod/sodium, mod/sodium_extra, mod/sophisticatedbackpacks (incompatible), mod/sophisticatedbackpackscreateintegration (incompatible), mod/sophisticatedcore (incompatible), mod/spectrelib (incompatible), mod/spruceui, mod/spyglass_improvements (incompatible), mod/subtle_effects, mod/supplementaries, mod/surveyor, mod/terrablender (incompatible), mod/terralith, mod/transition (incompatible), mod/travelerslib (incompatible), mod/trender (incompatible), mod/trimeffects (incompatible), mod/upgrade_aquatic (incompatible), mod/vc_gliders (incompatible), mod/veil (incompatible), mod/voxy, mod/wan_ancient_beasts, mod/waterdripsound, mod/yet_another_config_lib_v3 (incompatible), mod/yumi_mc_core, mod/yungsapi (incompatible), mod_data, supplementaries:generated_pack, bountifulfares:farmersdelight_dat, mod/lootr:datapacks/lootr_no_advancements, mod/lootr:datapacks/lootr_no_suspicious_blocks, railways:phantom_track_override, create:dynamic_data, create_dragons_plus:runtime
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -7101260370756212703
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
+	Launched Version: 1.21.1
+	Sinytra Connector: 2.0.0-beta.14+1.21.1
+		SINYTRA CONNECTOR IS PRESENT!
+		Please verify issues are not caused by Connector before reporting them to mod authors. If you're unsure, file a report on Connector's issue tracker.
+		Connector's issue tracker can be found at https://github.com/Sinytra/Connector/issues.
+		Installed Fabric mods:
+		| ================================================== | ============================== | ============================== | ==================== |
+		| surveyor-1.2.4+1.21_mapped_moj_1.21.1.jar          | Surveyor Map Framework         | surveyor                       | 1.2.4_1.21           |
+		| antique-atlas-3.1.2+1.21_mapped_moj_1.21.1.jar     | Antique Atlas                  | antique_atlas                  | 3.1.2_1.21           |
+		| Axiom-5.4.2-for-MC1.21.1$axiomclientapi_mapped_moj | axiomclientapi                 | com_moulberry_axiomclientapi   | 1.0.64               |
+		| continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.j | Continuity                     | continuity                     | 3.0.0_1.21.neoforge  |
+		| Axiom-5.4.2-for-MC1.21.1$lattice-1.3.0_mapped_moj_ | Lattice                        | lattice                        | 1.3.0                |
+		| voxy-0.2.14-alpha_mapped_moj_1.21.1.jar            | Voxy                           | voxy                           | 0.2.14-alpha         |
+		| immersive-winds-1.21.1-0.9_mapped_moj_1.21.1.jar   | Immersive Winds                | immersivewind                  | 0.9                  |
+		| Axiom-5.4.2-for-MC1.21.1_mapped_moj_1.21.1.jar     | Axiom                          | axiom                          | 5.4.2                |
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclient
+	ModLauncher services: 
+		sponge-mixin-0.15.2+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.42.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.42.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.42.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar connector_loader TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		kotlinforforge@5.11.0
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		skinlayers3d-neoforge-1.11.1-mc1.21.1.jar         |3d-Skin-Layers                |skinlayers3d                  |1.11.1              |Manifest: NOSIGNATURE
+		realmrpg_balloons-1.0.0-neoforge-1.21.1.jar       |[NoCube's] Realm RPG: Treasure|realmrpg_balloons             |1.0.0               |Manifest: NOSIGNATURE
+		alshanex_familiars-1.21.1_v4.0.1.jar              |Alshanex's Familiars Mod      |alshanex_familiars            |1.21.1_v4.0         |Manifest: NOSIGNATURE
+		alternate_current-mc1.21-1.9.0.jar                |Alternate Current             |alternate_current             |1.9.0               |Manifest: NOSIGNATURE
+		ambiance-neoforge-1.21-1.1.0.jar                  |Ambiance                      |ambiance                      |1.1.0               |Manifest: NOSIGNATURE
+		AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar        |AmbientSounds                 |ambientsounds                 |6.3.8               |Manifest: NOSIGNATURE
+		analogleverdrag-neoforge-1.21.1-1.4.0.jar         |Analog Lever Drag Control     |analogleverdrag               |0.9.85              |Manifest: NOSIGNATURE
+		antique-atlas-3.1.2+1.21_mapped_moj_1.21.1.jar    |Antique Atlas                 |antique_atlas                 |3.1.2_1.21          |Manifest: NOSIGNATURE
+		Apotheosis-1.21.1-8.5.2.jar                       |Apotheosis                    |apotheosis                    |8.5.2               |Manifest: NOSIGNATURE
+		ApothicAttributes-1.21.1-2.9.1.jar                |Apothic Attributes            |apothic_attributes            |2.9.1               |Manifest: NOSIGNATURE
+		ApothicEnchanting-1.21.1-1.5.2.jar                |Apothic Enchanting            |apothic_enchanting            |1.5.2               |Manifest: NOSIGNATURE
+		ApothicSpawners-1.21.1-1.3.4.jar                  |Apothic Spawners              |apothic_spawners              |1.3.4               |Manifest: NOSIGNATURE
+		Apotheosiscreate-1.0.0-neoforge-1.21.1.jar        |apothsiscreate                |apothsiscreate                |1.0.0               |Manifest: NOSIGNATURE
+		appleskin-neoforge-mc1.21-3.0.9.jar               |AppleSkin                     |appleskin                     |3.0.9+mc1.21        |Manifest: NOSIGNATURE
+		Aquaculture-1.21.1-2.7.21.jar                     |Aquaculture 2                 |aquaculture                   |2.7.21              |Manifest: NOSIGNATURE
+		aquaculturedelight-1.2.0-neoforge-1.21.1.jar      |Aquaculture Delight           |aquaculturedelight            |1.2.0               |Manifest: NOSIGNATURE
+		arcaneessenceblock-1.0.1-neoforge-1.21.1.jar      |ArcaneEssenceBlock            |arcaneessenceblock            |1.0.0               |Manifest: NOSIGNATURE
+		architectury-13.0.8-neoforge.jar                  |Architectury                  |architectury                  |13.0.8              |Manifest: NOSIGNATURE
+		ars_creo-1.21.1-5.2.0.jar                         |Ars Creo                      |ars_creo                      |5.2.0               |Manifest: NOSIGNATURE
+		ars_nouveau-1.21.1-5.11.4.jar                     |Ars Nouveau                   |ars_nouveau                   |5.11.4              |Manifest: NOSIGNATURE
+		artifacts-neoforge-13.2.1.jar                     |Artifacts                     |artifacts                     |13.2.1              |Manifest: NOSIGNATURE
+		athena-neoforge-1.21.1-4.0.6.jar                  |Athena                        |athena                        |4.0.6               |Manifest: NOSIGNATURE
+		Axiom-5.4.2-for-MC1.21.1_mapped_moj_1.21.1.jar    |Axiom                         |axiom                         |5.4.2               |Manifest: NOSIGNATURE
+		Axiom-5.4.2-for-MC1.21.1$axiomclientapi_mapped_moj|axiomclientapi                |com_moulberry_axiomclientapi  |1.0.64              |Manifest: NOSIGNATURE
+		azurelib-neo-1.21.1-3.1.8.jar                     |AzureLib                      |azurelib                      |3.1.8               |Manifest: NOSIGNATURE
+		better-advanced-tooltips-2101.1.0-build.1.jar     |Better Advanced Tooltips      |betteradvancedtooltips        |2101.1.0-build.1    |Manifest: NOSIGNATURE
+		BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar   |Better Advancements           |betteradvancements            |0.4.3.21            |Manifest: NOSIGNATURE
+		betterarcheology-neoforge-1.21.1-1.3.4.jar        |Better Archeology             |betterarcheology              |1.21.1-1.3.4        |Manifest: NOSIGNATURE
+		betterskies-1.0.2-neoforge-1.21.1.jar             |Better Skies                  |betterskies                   |1.0.2               |Manifest: NOSIGNATURE
+		BetterF3-11.0.3-NeoForge-1.21.1.jar               |BetterF3                      |betterf3                      |11.0.3              |Manifest: NOSIGNATURE
+		biomereplacer-2.2-hippo-neo.jar                   |Biome Replacer                |biome_replacer                |2.2-hippo           |Manifest: NOSIGNATURE
+		blueprint-1.21.1-8.1.0.jar                        |Blueprint                     |blueprint                     |8.1.0               |Manifest: NOSIGNATURE
+		bookshelf-neoforge-1.21.1-21.1.81.jar             |Bookshelf                     |bookshelf                     |21.1.81             |Manifest: NOSIGNATURE
+		bountifulfares-neoforge-1.21.1-3.0.8.jar          |Bountiful Fares               |bountifulfares                |3.0.8               |Manifest: NOSIGNATURE
+		carryon-neoforge-1.21.1-2.2.4.4.jar               |Carry On                      |carryon                       |2.2.4               |Manifest: NOSIGNATURE
+		chefsdelight-1.0.5-neoforge-1.21.1.jar            |Chefs Delight                 |chefsdelight                  |1.0.5               |Manifest: NOSIGNATURE
+		Chimes-v2.1.1-1.21.1-NeoForge.jar                 |Chimes                        |chimes                        |2.1.1               |Manifest: NOSIGNATURE
+		chipped-neoforge-1.21.1-4.0.2.jar                 |Chipped                       |chipped                       |4.0.2               |Manifest: NOSIGNATURE
+		Chunky-NeoForge-1.4.23.jar                        |Chunky                        |chunky                        |1.4.23              |Manifest: NOSIGNATURE
+		cloth-config-15.0.140-neoforge.jar                |Cloth Config v15 API          |cloth_config                  |15.0.140            |Manifest: NOSIGNATURE
+		comforts-neoforge-9.0.5+1.21.1.jar                |Comforts                      |comforts                      |9.0.5+1.21.1        |Manifest: NOSIGNATURE
+		common-networking-neoforge-1.0.16-1.21.jar        |Common Networking             |commonnetworking              |1.0.16-1.21         |Manifest: NOSIGNATURE
+		conditional-mixin-neoforge-0.6.4.jar              |conditional mixin             |conditional_mixin             |0.6.4               |Manifest: NOSIGNATURE
+		configuration-neoforge-1.21.1-3.1.1.jar           |Configuration                 |configuration                 |3.1.1               |Manifest: NOSIGNATURE
+		continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.j|Continuity                    |continuity                    |3.0.0_1.21.neoforge |Manifest: NOSIGNATURE
+		Controlling-neoforge-1.21.1-19.0.5.jar            |Controlling                   |controlling                   |19.0.5              |Manifest: NOSIGNATURE
+		coolrain-1.21.1-NeoForge-1.0.1.jar                |Cool Rain                     |coolrain                      |1.0.1               |Manifest: NOSIGNATURE
+		Corgilib-NeoForge-1.21.1-5.0.0.9.jar              |CorgiLib                      |corgilib                      |5.0.0.9             |Manifest: NOSIGNATURE
+		create-1.21.1-6.0.10.jar                          |Create                        |create                        |6.0.10              |Manifest: NOSIGNATURE
+		create-aeronautics-bundled-1.21.1-1.2.1.jar       |Create Aeronautics            |aeronautics_bundled           |1.2.1               |Manifest: NOSIGNATURE
+		dev.eriksonn.aeronautics.aeronautics-neoforge-1.21|Create Aeronautics            |aeronautics                   |1.2.1               |Manifest: NOSIGNATURE
+		bits_n_bobs-0.0.44.jar                            |Create Bits 'n' Bobs          |bits_n_bobs                   |0.0.44              |Manifest: NOSIGNATURE
+		createdeco-2.1.3.jar                              |Create Deco                   |createdeco                    |2.1.3               |Manifest: NOSIGNATURE
+		createdieselgenerators-1.21.1-1.3.11.jar          |Create Diesel Generators      |createdieselgenerators        |1.21.1-1.3.11       |Manifest: NOSIGNATURE
+		Create Encased-1.21.1-1.8-ht2.jar                 |Create Encased                |createcasing                  |1.8-ht2             |Manifest: NOSIGNATURE
+		cmparallelpipes-neoforge-2.0.2.jar                |Create More: Parallel Pipes   |cmparallelpipes               |2.0.2               |Manifest: NOSIGNATURE
+		dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.2.|Create Offroad                |offroad                       |1.2.1               |Manifest: NOSIGNATURE
+		create_double_ore-1.21.1-1.0.3-neoforge.jar       |Create Ore Doubling           |create_double_ore             |1.0.3               |Manifest: NOSIGNATURE
+		createoreexcavation-1.21-1.6.8.jar                |Create Ore Excavation         |createoreexcavation           |1.6.8               |Manifest: NOSIGNATURE
+		createpropulsion-1.1.3.jar                        |Create Propulsion: Simulated  |createpropulsion              |1.1.3               |Manifest: NOSIGNATURE
+		dev.simulated_team.simulated.simulated-neoforge-1.|Create Simulated              |simulated                     |1.2.1               |Manifest: NOSIGNATURE
+		sliceanddice-forge-4.2.4.jar                      |Create Slice & Dice           |sliceanddice                  |4.2.4               |Manifest: NOSIGNATURE
+		bellsandwhistles-0.4.7-1.21.1.jar                 |Create: Bells & Whistles      |bellsandwhistles              |0.4.7-1.21.1        |Manifest: NOSIGNATURE
+		create_blazing_hot-0.7.4+neoforge-mc1.21.1.jar    |Create: Blazing Hot           |blazinghot                    |0.7.4+neoforge-mc1.2|Manifest: NOSIGNATURE
+		copycats-3.0.4+mc.1.21.1-neoforge.jar             |Create: Copycats+             |copycats                      |3.0.4+mc.1.21.1-neof|Manifest: NOSIGNATURE
+		create_deep_dark-3.0.2-neoforge-1.21.1.jar        |Create: Deep Dark             |create_deep_dark              |3.0.2               |Manifest: NOSIGNATURE
+		CreateDragonsPlus-1.10.1.jar                      |Create: Dragons Plus          |create_dragons_plus           |1.10.1              |Manifest: NOSIGNATURE
+		DnDesires-1.21.1-2.3a-BETA.jar                    |Create: Dreams n' Desires     |dndesires                     |2.3a-BETA           |Manifest: NOSIGNATURE
+		create_easy_structures-0.2a-neoforge-1.21.1.jar   |Create: Easy Structures       |create_easy_structures        |0.2                 |Manifest: NOSIGNATURE
+		create-enchantment-industry-2.3.1.jar             |Create: Enchantment Industry  |create_enchantment_industry   |2.3.1               |Manifest: NOSIGNATURE
+		create-integrated-farming-1.2.2.jar               |Create: Integrated Farming    |create_integrated_farming     |1.2.2               |Manifest: NOSIGNATURE
+		interiors-1.21.1-neoforge-0.6.1.jar               |Create: Interiors             |interiors                     |0.6.1               |Manifest: NOSIGNATURE
+		create-more-girder-2.0.1-neo.jar                  |Create: More Girder           |createmoregirder              |2.0.1               |Manifest: NOSIGNATURE
+		create_oxidized-0.1.3.jar                         |Create: Oxidized              |create_oxidized               |0.1.3               |Manifest: NOSIGNATURE
+		powergrid-mc1.21.1-0.5.5.1.jar                    |Create: Power Grid            |powergrid                     |0.5.5.1             |Manifest: NOSIGNATURE
+		create_sky_village-0.0.38 NeoForge 1.21.1.jar     |Create: Sky Village           |create_sky_village            |0.0.38              |Manifest: NOSIGNATURE
+		railways-0.2.0+neoforge-mc1.21.1.jar              |Create: Steam 'n' Rails 1.21.1|railways                      |0.2.0+neoforge-mc1.2|Manifest: NOSIGNATURE
+		create_structures_arise NeoForge 1.21.1 -175.48.47|Create: Structures Arise      |create_structures_arise       |175.48.47           |Manifest: NOSIGNATURE
+		create_ultimate_factory-2.2.4-neoforge-1.21.1.jar |Create: Ultimate Factory      |create_ultimate_factory       |2.2.4               |Manifest: NOSIGNATURE
+		create_wizardry-1.21.1-0.4.2.jar                  |Create: Wizardry              |create_wizardry               |1.21.1-0.4.2        |Manifest: NOSIGNATURE
+		CreativeCore_NEOFORGE_v2.13.38_mc1.21.1.jar       |CreativeCore                  |creativecore                  |2.13.38             |Manifest: NOSIGNATURE
+		CNB-1.21.1-neoforge-1.7.8.jar                     |Creatures and Beasts: Unoffici|cnb                           |1.7.8               |Manifest: NOSIGNATURE
+		crittersandcompanions-neoforge-1.21.1-2.3.4.jar   |Critters and Companions       |crittersandcompanions         |1.21.1-2.3.4        |Manifest: NOSIGNATURE
+		cwb-neoforge-3.0.0+mc1.21.jar                     |Cubes Without Borders         |cubes_without_borders         |3.0.0+mc1.21        |Manifest: NOSIGNATURE
+		curios-neoforge-9.5.1+1.21.1.jar                  |Curios API                    |curios                        |9.5.1+1.21.1        |Manifest: NOSIGNATURE
+		Design-n-Decor-1.21.1-2.1.0.jar                   |Design n' Decor               |dndecor                       |2.1.0               |Manifest: NOSIGNATURE
+		diabolical-islands-1.0.0.jar                      |Diabolical Islands            |mr_diabolical_islands         |1.0.0               |Manifest: NOSIGNATURE
+		diagonalblocks-neoforge-21.1.2.jar                |Diagonal Blocks               |diagonalblocks                |21.1.2              |Manifest: NOSIGNATURE
+		DiagonalFences-v21.1.1-1.21.1-NeoForge.jar        |Diagonal Fences               |diagonalfences                |21.1.1              |Manifest: NOSIGNATURE
+		DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar         |Diagonal Walls                |diagonalwalls                 |21.1.2              |Manifest: NOSIGNATURE
+		DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar       |Diagonal Windows              |diagonalwindows               |21.1.1              |Manifest: NOSIGNATURE
+		Drip Sounds-0.5.2+1.21.8-NeoForge.jar             |Drip Sounds                   |waterdripsound                |0.5.2               |Manifest: NOSIGNATURE
+		e4mc-neoforge-6.1.0.jar                           |e4mc                          |e4mc                          |6.1.0               |Manifest: NOSIGNATURE
+		enchdesc-neoforge-1.21.1-21.1.9.jar               |EnchantmentDescriptions       |enchdesc                      |21.1.9              |Manifest: NOSIGNATURE
+		endersdelight-1.3.0.jar                           |Ender's Delight               |endersdelight                 |1.3.0               |Manifest: NOSIGNATURE
+		entity_model_features-3.2.4-1.21-neoforge.jar     |Entity Model Features         |entity_model_features         |3.2.4               |Manifest: NOSIGNATURE
+		entity_texture_features_1.21-neoforge-7.1.jar     |Entity Texture Features       |entity_texture_features       |7.1                 |Manifest: NOSIGNATURE
+		entityculling-neoforge-1.10.2-mc1.21.1.jar        |EntityCulling                 |entityculling                 |1.10.2              |Manifest: NOSIGNATURE
+		expandability-neoforge-12.0.0.jar                 |ExpandAbility                 |expandability                 |12.0.0              |Manifest: NOSIGNATURE
+		expandeddelight-0.1.4.jar                         |Expanded Delight              |expandeddelight               |0.1.4               |Manifest: NOSIGNATURE
+		familiarslib-1.21.1-1.7_HotFix.jar                |FamiliarsLib                  |familiarslib                  |1.21.1-1.7          |Manifest: NOSIGNATURE
+		fancymenu_neoforge_3.9.1_MC_1.21.1.jar            |FancyMenu                     |fancymenu                     |3.9.1               |Manifest: NOSIGNATURE
+		FarmersDelight-1.21.1-1.3.2.jar                   |Farmer's Delight              |farmersdelight                |1.3.2               |Manifest: NOSIGNATURE
+		ferritecore-7.0.3-neoforge.jar                    |Ferrite Core                  |ferritecore                   |7.0.3               |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
+		flywheel-neoforge-1.21.1-1.0.6.jar                |Flywheel                      |flywheel                      |1.0.6               |Manifest: NOSIGNATURE
+		forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar     |Forgified Fabric API          |fabric_api                    |0.116.7+2.2.4+1.21.1|Manifest: NOSIGNATURE
+		fabric-api-base-0.4.42+d1308ded19.jar             |Forgified Fabric API Base     |fabric_api_base               |0.4.42+d1308ded19   |Manifest: NOSIGNATURE
+		fabric-api-lookup-api-v1-1.6.71+c290471319.jar    |Forgified Fabric API Lookup AP|fabric_api_lookup_api_v1      |1.6.71+c290471319   |Manifest: NOSIGNATURE
+		fabric-biome-api-v1-13.0.31+1e62d33c19.jar        |Forgified Fabric Biome API (v1|fabric_biome_api_v1           |13.0.31+1e62d33c19  |Manifest: NOSIGNATURE
+		fabric-block-api-v1-1.1.0+b0c22bb819.jar          |Forgified Fabric Block API (v1|fabric_block_api_v1           |1.1.0+b0c22bb819    |Manifest: NOSIGNATURE
+		fabric-blockrenderlayer-v1-1.1.52+c290471319.jar  |Forgified Fabric BlockRenderLa|fabric_blockrenderlayer_v1    |1.1.52+c290471319   |Manifest: NOSIGNATURE
+		fabric-block-view-api-v2-1.0.11+e9036fd419.jar    |Forgified Fabric BlockView API|fabric_block_view_api_v2      |1.0.11+e9036fd419   |Manifest: NOSIGNATURE
+		fabric-client-tags-api-v1-1.1.15+e053909619.jar   |Forgified Fabric Client Tags  |fabric_client_tags_api_v1     |1.1.15+e053909619   |Manifest: NOSIGNATURE
+		fabric-command-api-v2-2.2.28+36d727be19.jar       |Forgified Fabric Command API (|fabric_command_api_v2         |2.2.28+36d727be19   |Manifest: NOSIGNATURE
+		fabric-content-registries-v0-8.0.19+5e0d320019.jar|Forgified Fabric Content Regis|fabric_content_registries_v0  |8.0.19+5e0d320019   |Manifest: NOSIGNATURE
+		fabric-convention-tags-v1-2.1.5+7f945d5b19.jar    |Forgified Fabric Convention Ta|fabric_convention_tags_v1     |2.1.5+7f945d5b19    |Manifest: NOSIGNATURE
+		fabric-convention-tags-v2-2.11.1+87e5848019.jar   |Forgified Fabric Convention Ta|fabric_convention_tags_v2     |2.11.1+87e5848019   |Manifest: NOSIGNATURE
+		fabric-data-attachment-api-v1-1.4.5+26d408aa19.jar|Forgified Fabric Data Attachme|fabric_data_attachment_api_v1 |1.4.5+26d408aa19    |Manifest: NOSIGNATURE
+		fabric-data-generation-api-v1-20.2.34+a4c3605619.j|Forgified Fabric Data Generati|fabric_data_generation_api_v1 |20.2.34+a4c3605619  |Manifest: NOSIGNATURE
+		fabric-entity-events-v1-1.8.0+5ede667619.jar      |Forgified Fabric Entity Events|fabric_entity_events_v1       |1.8.0+5ede667619    |Manifest: NOSIGNATURE
+		fabric-events-interaction-v0-0.7.13+86e0887119.jar|Forgified Fabric Events Intera|fabric_events_interaction_v0  |0.7.13+86e0887119   |Manifest: NOSIGNATURE
+		fabric-game-rule-api-v1-1.0.53+36d727be19.jar     |Forgified Fabric Game Rule API|fabric_game_rule_api_v1       |1.0.53+36d727be19   |Manifest: NOSIGNATURE
+		fabric-gametest-api-v1-2.0.5+29f188ce19.jar       |Forgified Fabric Game Test API|fabric_gametest_api_v1        |2.0.5+29f188ce19    |Manifest: NOSIGNATURE
+		fabric-item-api-v1-11.2.0+0c57911319.jar          |Forgified Fabric Item API (v1)|fabric_item_api_v1            |11.2.0+0c57911319   |Manifest: NOSIGNATURE
+		fabric-item-group-api-v1-4.1.7+e324903319.jar     |Forgified Fabric Item Group AP|fabric_item_group_api_v1      |4.1.7+e324903319    |Manifest: NOSIGNATURE
+		fabric-key-binding-api-v1-1.0.47+62cc7ce119.jar   |Forgified Fabric Key Binding A|fabric_key_binding_api_v1     |1.0.47+62cc7ce119   |Manifest: NOSIGNATURE
+		fabric-lifecycle-events-v1-2.6.0+e40d8add19.jar   |Forgified Fabric Lifecycle Eve|fabric_lifecycle_events_v1    |2.6.0+e40d8add19    |Manifest: NOSIGNATURE
+		fabric-loot-api-v2-3.0.15+a3ee712d19.jar          |Forgified Fabric Loot API (v2)|fabric_loot_api_v2            |3.0.15+a3ee712d19   |Manifest: NOSIGNATURE
+		fabric-loot-api-v3-1.0.3+333dfad919.jar           |Forgified Fabric Loot API (v3)|fabric_loot_api_v3            |1.0.3+333dfad919    |Manifest: NOSIGNATURE
+		fabric-message-api-v1-6.0.14+6a754fce19.jar       |Forgified Fabric Message API (|fabric_message_api_v1         |6.0.14+6a754fce19   |Manifest: NOSIGNATURE
+		fabric-model-loading-api-v1-2.1.0+6e8f52c719.jar  |Forgified Fabric Model Loading|fabric_model_loading_api_v1   |2.1.0+6e8f52c719    |Manifest: NOSIGNATURE
+		fabric-networking-api-v1-4.3.0+30a980d919.jar     |Forgified Fabric Networking AP|fabric_networking_api_v1      |4.3.0+30a980d919    |Manifest: NOSIGNATURE
+		fabric-object-builder-api-v1-15.2.1+cc242efd19.jar|Forgified Fabric Object Builde|fabric_object_builder_api_v1  |15.2.1+cc242efd19   |Manifest: NOSIGNATURE
+		fabric-particles-v1-4.0.2+824f924c19.jar          |Forgified Fabric Particles (v1|fabric_particles_v1           |4.0.2+824f924c19    |Manifest: NOSIGNATURE
+		fabric-recipe-api-v1-5.0.15+59440bcc19.jar        |Forgified Fabric Recipe API (v|fabric_recipe_api_v1          |5.0.15+59440bcc19   |Manifest: NOSIGNATURE
+		fabric-registry-sync-v0-5.3.1+f9aace1619.jar      |Forgified Fabric Registry Sync|fabric_registry_sync_v0       |5.3.1+f9aace1619    |Manifest: NOSIGNATURE
+		fabric-renderer-indigo-1.7.1+9125b6dc19.jar       |Forgified Fabric Renderer - In|fabric_renderer_indigo        |1.7.1+9125b6dc19    |Manifest: NOSIGNATURE
+		fabric-renderer-api-v1-3.4.1+9125b6dc19.jar       |Forgified Fabric Renderer API |fabric_renderer_api_v1        |3.4.1+9125b6dc19    |Manifest: NOSIGNATURE
+		fabric-rendering-v1-5.1.0+1a09bd5a19.jar          |Forgified Fabric Rendering (v1|fabric_rendering_v1           |5.1.0+1a09bd5a19    |Manifest: NOSIGNATURE
+		fabric-rendering-data-attachment-v1-0.3.49+73761d2|Forgified Fabric Rendering Dat|fabric_rendering_data_attachme|0.3.49+73761d2e19   |Manifest: NOSIGNATURE
+		fabric-rendering-fluids-v1-3.1.6+a51883b219.jar   |Forgified Fabric Rendering Flu|fabric_rendering_fluids_v1    |3.1.6+a51883b219    |Manifest: NOSIGNATURE
+		fabric-resource-conditions-api-v1-4.3.0+5bdd099819|Forgified Fabric Resource Cond|fabric_resource_conditions_api|4.3.0+5bdd099819    |Manifest: NOSIGNATURE
+		fabric-resource-loader-v0-1.3.1+4ea8954419.jar    |Forgified Fabric Resource Load|fabric_resource_loader_v0     |1.3.1+4ea8954419    |Manifest: NOSIGNATURE
+		fabric-screen-api-v1-2.0.25+0ae1214819.jar        |Forgified Fabric Screen API (v|fabric_screen_api_v1          |2.0.25+0ae1214819   |Manifest: NOSIGNATURE
+		fabric-screen-handler-api-v1-1.3.90+8dbc56dd19.jar|Forgified Fabric Screen Handle|fabric_screen_handler_api_v1  |1.3.90+8dbc56dd19   |Manifest: NOSIGNATURE
+		fabric-sound-api-v1-1.0.23+10b84f8419.jar         |Forgified Fabric Sound API (v1|fabric_sound_api_v1           |1.0.23+10b84f8419   |Manifest: NOSIGNATURE
+		fabric-transfer-api-v1-5.4.3+a25cb45619.jar       |Forgified Fabric Transfer API |fabric_transfer_api_v1        |5.4.3+a25cb45619    |Manifest: NOSIGNATURE
+		fabric-transitive-access-wideners-v1-6.2.0+6c854b6|Forgified Fabric Transitive Ac|fabric_transitive_access_widen|6.2.0+6c854b6f19    |Manifest: NOSIGNATURE
+		freecam-neoforge-1.3.0+mc1.21.jar                 |Freecam                       |freecam                       |1.3.0+mc1.21        |Manifest: NOSIGNATURE
+		ftb-library-neoforge-2101.1.31.jar                |FTB Library                   |ftblibrary                    |2101.1.31           |Manifest: NOSIGNATURE
+		ftb-quests-neoforge-2101.1.24.jar                 |FTB Quests                    |ftbquests                     |2101.1.24           |Manifest: NOSIGNATURE
+		ftb-teams-neoforge-2101.1.10.jar                  |FTB Teams                     |ftbteams                      |2101.1.10           |Manifest: NOSIGNATURE
+		ftb-xmod-compat-neoforge-21.1.8.jar               |FTB XMod Compat               |ftbxmodcompat                 |21.1.8              |Manifest: NOSIGNATURE
+		fusion-1.2.12-neoforge-mc1.21.1.jar               |Fusion                        |fusion                        |1.2.12              |Manifest: NOSIGNATURE
+		fzzy_config-0.7.6+1.21+neoforge.jar               |Fzzy Config                   |fzzy_config                   |0.7.6+1.21+neoforge |Manifest: NOSIGNATURE
+		geckolib-neoforge-1.21.1-4.8.4.jar                |GeckoLib 4                    |geckolib                      |4.8.4               |Manifest: NOSIGNATURE
+		ghosts-neoforge-1.21.1-1.3.3.jar                  |Ghosts                        |ghosts                        |1.3.3               |Manifest: NOSIGNATURE
+		gliders-1.21.1-neoforge-1.1.8.jar                 |Gliders                       |vc_gliders                    |1.1.8               |Manifest: NOSIGNATURE
+		handcrafted-neoforge-1.21.1-4.0.3.jar             |Handcrafted                   |handcrafted                   |4.0.3               |Manifest: NOSIGNATURE
+		[1.21.1-Neoforge] Hybrid Aquatic 1.5.5.jar        |Hybrid Aquatic                |hybrid_aquatic                |1.5.5               |Manifest: NOSIGNATURE
+		ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar        |ImmediatelyFast               |immediatelyfast               |1.6.10+1.21.1       |Manifest: NOSIGNATURE
+		immersive_paintings-neoforge-1.21.1-0.7.6.jar     |Immersive Paintings           |immersive_paintings           |0.7.6               |Manifest: NOSIGNATURE
+		immersive-winds-1.21.1-0.9_mapped_moj_1.21.1.jar  |Immersive Winds               |immersivewind                 |0.9                 |Manifest: NOSIGNATURE
+		infiniverse-568341-5486311.jar                    |Infiniverse                   |infiniverse                   |2.0.1.0             |Manifest: NOSIGNATURE
+		iris-neoforge-1.8.12+mc1.21.1.jar                 |Iris                          |iris                          |1.8.12-snapshot+mc1.|Manifest: NOSIGNATURE
+		irons_lib-1.21.1-1.0.2.jar                        |Iron's Lib                    |irons_lib                     |1.21.1-1.0.2        |Manifest: NOSIGNATURE
+		irons_spells_js-4.0.3.jar                         |Iron's Spellbooks KubeJS      |irons_spells_js               |4.0.3               |Manifest: NOSIGNATURE
+		irons_spellbooks-1.21.1-3.15.6.jar                |Iron's Spells 'n Spellbooks   |irons_spellbooks              |1.21.1-3.15.6       |Manifest: NOSIGNATURE
+		Jade-1.21.1-NeoForge-15.10.5.jar                  |Jade                          |jade                          |15.10.5+neoforge    |Manifest: NOSIGNATURE
+		JadeAddons-1.21.1-NeoForge-6.1.0.jar              |Jade Addons                   |jadeaddons                    |6.1.0+neoforge      |Manifest: NOSIGNATURE
+		jurassicsaga-neo-1.21.1-0.1.11.1.jar              |JurassicSaga                  |jurassicsaga                  |0.1.11.1            |Manifest: NOSIGNATURE
+		jei-1.21.1-neoforge-19.27.0.340.jar               |Just Enough Items             |jei                           |19.27.0.340         |Manifest: NOSIGNATURE
+		JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar  |Just Enough Resources         |jeresources                   |1.6.0.17            |Manifest: NOSIGNATURE
+		Kiwi-1.21.1-NeoForge-15.8.3.jar                   |Kiwi Library                  |kiwi                          |15.8.3+neoforge     |Manifest: NOSIGNATURE
+		konkrete_neoforge_1.9.9_MC_1.21.jar               |Konkrete                      |konkrete                      |1.9.9               |Manifest: NOSIGNATURE
+		thedarkcolour.kffmod-5.11.0.jar                   |Kotlin For Forge              |kotlinforforge                |5.11.0              |Manifest: NOSIGNATURE
+		kubejs-neoforge-2101.7.2-build.368.jar            |KubeJS                        |kubejs                        |2101.7.2-build.368  |Manifest: NOSIGNATURE
+		kubejs-create-neoforge-2101.3.1-build.18.jar      |KubeJS Create                 |kubejs_create                 |2101.3.1-build.18   |Manifest: NOSIGNATURE
+		kubejsdelight-1.1.4.jar                           |KubeJSDelight                 |kubejsdelight                 |1.1.4               |Manifest: NOSIGNATURE
+		lambdynamiclights-4.8.8+1.21.1.jar                |LambDynamicLights             |lambdynlights                 |4.8.8+1.21.1        |Manifest: NOSIGNATURE
+		lambdynamiclights-api-4.8.8+1.21.1-mojmap.jar     |LambDynamicLights (API)       |lambdynlights_api             |4.8.8+1.21.1        |Manifest: NOSIGNATURE
+		lambdynamiclights-4.8.8+1.21.1-neoforge.jar       |LambDynamicLights (Runtime)   |lambdynlights_runtime         |4.8.8+1.21.1        |Manifest: NOSIGNATURE
+		Axiom-5.4.2-for-MC1.21.1$lattice-1.3.0_mapped_moj_|Lattice                       |lattice                       |1.3.0               |Manifest: NOSIGNATURE
+		lithium-neoforge-0.15.3+mc1.21.1.jar              |Lithium                       |lithium                       |0.15.3+mc1.21.1     |Manifest: NOSIGNATURE
+		lithostitched-1.7.6-neoforge-21.1.jar             |Lithostitched                 |lithostitched                 |1.7.6               |Manifest: NOSIGNATURE
+		loot_journal-neoforge-1.21.1-4.0.1.jar            |Loot Journal                  |loot_journal                  |4.0.1               |Manifest: NOSIGNATURE
+		lootr-neoforge-1.21.1-1.11.37.120.jar             |Lootr                         |lootr                         |1.21.1-1.11.37.120  |Manifest: NOSIGNATURE
+		lukis-ancient-cities-v1.2.jar                     |Luki's Ancient Cities         |mr_lukis_ancientcities        |1-v1.2              |Manifest: NOSIGNATURE
+		lukis-crazy-chambers-1.0.3.jar                    |Luki's Crazy Chambers         |mr_lukis_crazychambers        |1.0.3               |Manifest: NOSIGNATURE
+		lukis-grand-capitals-1.1.3.jar                    |Luki's Grand Capitals         |mr_lukis_grandcapitals        |1.1.3               |Manifest: NOSIGNATURE
+		lukis-strongholds-v1.0.jar                        |Luki's Strongholds            |mr_lukis_strongholds          |1-v1.0              |Manifest: NOSIGNATURE
+		lukis-woodland-mansions-v1.0.jar                  |Luki's Woodland Mansions      |mr_lukis_woodlandmansions     |1-v1.0              |Manifest: NOSIGNATURE
+		melody_neoforge_1.0.10_MC_1.21.jar                |Melody                        |melody                        |1.0.10              |Manifest: NOSIGNATURE
+		client-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		Mod Menu (NeoForge Edition) 1.21.1-1.0.2.jar      |Mod Menu (NeoForge Edition)   |mod_menu                      |1.0.2               |Manifest: NOSIGNATURE
+		modernfix-neoforge-5.27.7+mc1.21.1.jar            |ModernFix                     |modernfix                     |5.27.7+mc1.21.1     |Manifest: NOSIGNATURE
+		moogs_structures-neoforge-1.21.1-2.0.2.jar        |Moog's Structure Lib          |moogs_structures              |2.0.2               |Manifest: NOSIGNATURE
+		MoogsSoaringStructures-1.21-2.1.0.jar             |MoogsSoaringStructures        |mss                           |2.1.0               |Manifest: NOSIGNATURE
+		MoogsVoyagerStructures-1.21-5.0.10.jar            |MoogsVoyagerStructures        |mvs                           |5.0.10              |Manifest: NOSIGNATURE
+		moonlight-neoforge-1.21.1-3.0.9.jar               |Moonlight Lib                 |moonlight                     |1.21.1-3.0.9        |Manifest: NOSIGNATURE
+		MouseTweaks-neoforge-mc1.21-2.26.1.jar            |Mouse Tweaks                  |mousetweaks                   |2.26.1              |Manifest: NOSIGNATURE
+		MyNethersDelight-1.21.1-1.10.2.jar                |My Nether's Delight           |mynethersdelight              |1.10.2              |Manifest: NOSIGNATURE
+		NaturesCompass-1.21.1-3.4.0-neoforge.jar          |Nature's Compass              |naturescompass                |1.21.1-3.4.0-neoforg|Manifest: NOSIGNATURE
+		neoforge-21.1.228-universal.jar                   |NeoForge                      |neoforge                      |21.1.228            |Manifest: NOSIGNATURE
+		nexuslib-neoforge-1.21.1-1.1.4.jar                |NexusLib                      |nexuslib                      |1.1.4               |Manifest: NOSIGNATURE
+		notenoughanimations-neoforge-1.12.3-mc1.21.1.jar  |NotEnoughAnimations           |notenoughanimations           |1.12.3              |Manifest: NOSIGNATURE
+		nuggets-neoforge-1.21.1-1.1.0.48.jar              |Nuggets                       |nuggets                       |1.1.0.48            |Manifest: NOSIGNATURE
+		OctoLib-NEOFORGE-0.6.2+1.21.jar                   |OctoLib                       |octolib                       |0.6.2               |Manifest: NOSIGNATURE
+		Oh-The-Biomes-Weve-Gone-NeoForge-2.5.5.jar        |Oh The Biomes We've Gone      |biomeswevegone                |2.5.5               |Manifest: NOSIGNATURE
+		Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar |Oh The Trees You'll Grow      |ohthetreesyoullgrow           |5.3.2               |Manifest: NOSIGNATURE
+		eg_particle_interactions-0.4.1-neoforge-mc1.21.1.j|Particle Interactions         |eg_particle_interactions      |0.4.1               |Manifest: NOSIGNATURE
+		particlerain-4.0.0-beta.10+1.21.1-neoforge.jar    |Particle Rain                 |particlerain                  |4.0.0-beta.10       |Manifest: NOSIGNATURE
+		Placebo-1.21.1-9.9.1.jar                          |Placebo                       |placebo                       |9.9.1               |Manifest: NOSIGNATURE
+		TextPlaceholderAPI-neoforge-e1a427d5b9.jar        |Placeholder API Neoforge      |placeholder_api               |2.4.1+1.21          |Manifest: NOSIGNATURE
+		player-animation-lib-forge-2.0.4+1.21.1.jar       |Player Animator               |playeranimator                |2.0.4+1.21.1        |Manifest: NOSIGNATURE
+		ponder-neoforge-1.0.82+mc1.21.1.jar               |Ponder                        |ponder                        |1.0.82+mc1.21.1     |Manifest: NOSIGNATURE
+		ponderjs-neoforge-1.21.1-2.4.0.jar                |PonderJS                      |ponderjs                      |1.21.1-2.4.0        |Manifest: NOSIGNATURE
+		prickle-neoforge-1.21.1-21.1.11.jar               |PrickleMC                     |prickle                       |21.1.11             |Manifest: NOSIGNATURE
+		pridelib-1.2.4+1.21.1-mojmap.jar                  |Pride Lib                     |pride                         |1.2.4+1.21.1        |Manifest: NOSIGNATURE
+		ProbeJS-8.0.2.jar                                 |ProbeJS                       |probejs                       |8.0.2               |Manifest: NOSIGNATURE
+		PuzzlesLib-v21.1.39-1.21.1-NeoForge.jar           |Puzzles Lib                   |puzzleslib                    |21.1.39             |Manifest: NOSIGNATURE
+		realmrpg_skeletons-1.1.0-neoforge-1.21.1.jar      |Realm RPG: Fallen Adventurers |realmrpg_skeletons            |1.1.0               |Manifest: NOSIGNATURE
+		relics-1.21.1-0.12.4.jar                          |Relics                        |relics                        |0.12.4              |Manifest: NOSIGNATURE
+		reliquified_irons_spells_and_spellbooks-1.21.1-0.2|Reliquified Iron's Spells 'n S|reliquified_irons_spells_and_s|0.2.5               |Manifest: NOSIGNATURE
+		reliquified_artifacts-1.21.1-1.0.6.jar            |reliquified_artifacts         |reliquified_artifacts         |1.0.6               |Manifest: NOSIGNATURE
+		resourcefullib-neoforge-1.21-3.0.12.jar           |Resourceful Lib               |resourcefullib                |3.0.12              |Manifest: NOSIGNATURE
+		resourcefulconfig-neoforge-1.21-3.0.11.jar        |Resourcefulconfig             |resourcefulconfig             |3.0.11              |Manifest: NOSIGNATURE
+		rhino-2101.2.7-build.81.jar                       |Rhino                         |rhino                         |2101.2.7-build.81   |Manifest: NOSIGNATURE
+		Ribbits-1.21.1-NeoForge-4.1.6.jar                 |Ribbits                       |ribbits                       |1.21.1-NeoForge-4.1.|Manifest: NOSIGNATURE
+		sable-neoforge-1.21.1-1.2.2.jar                   |Sable                         |sable                         |1.2.2               |Manifest: NOSIGNATURE
+		sable-companion-common-1.21.1-1.6.0.jar           |Sable Companion               |sablecompanion                |1.6.0               |Manifest: NOSIGNATURE
+		Searchables-neoforge-1.21.1-1.0.2.jar             |Searchables                   |searchables                   |1.0.2               |Manifest: NOSIGNATURE
+		org.sinytra.connector-2.0.0-beta.14+1.21.1-mod.jar|Sinytra Connector             |connector                     |2.0.0-beta.14+1.21.1|Manifest: NOSIGNATURE
+		sky_archipelago-1.3.3.jar                         |Sky Archipelago               |sky_archipelago               |1.3.3               |Manifest: NOSIGNATURE
+		SkyVillages-1.0.6-1.21.x-neoforge-release.jar     |Sky Villages                  |skyvillages                   |1.0.6               |Manifest: NOSIGNATURE
+		sky_whale_ship-neoforge-1.21.1.jar                |Sky Whale Ship                |sky_whale_ship                |1.0.3               |Manifest: NOSIGNATURE
+		SnowRealMagic-1.21.1-NeoForge-12.2.1.jar          |Snow! Real Magic!             |snowrealmagic                 |12.2.1+neoforge     |Manifest: NOSIGNATURE
+		sodium-neoforge-0.6.13+mc1.21.1.jar               |Sodium                        |sodium                        |0.6.13+mc1.21.1     |Manifest: NOSIGNATURE
+		sodium-extra-neoforge-0.6.0+mc1.21.1.jar          |Sodium Extra                  |sodium_extra                  |0.6.0+mc1.21.1      |Manifest: NOSIGNATURE
+		sophisticatedbackpacks-1.21.1-3.25.45.1742.jar    |Sophisticated Backpacks       |sophisticatedbackpacks        |3.25.45             |Manifest: NOSIGNATURE
+		sophisticatedbackpackscreateintegration-1.21.1-0.1|Sophisticated Backpacks Create|sophisticatedbackpackscreatein|0.1.5               |Manifest: NOSIGNATURE
+		sophisticatedcore-1.21.1-1.4.39.1852.jar          |Sophisticated Core            |sophisticatedcore             |1.4.39              |Manifest: NOSIGNATURE
+		spectrelib-neoforge-0.17.2+1.21.jar               |SpectreLib                    |spectrelib                    |0.17.2+1.21         |Manifest: NOSIGNATURE
+		spruceui-6.2.5+1.21.1-mojmap.jar                  |SpruceUI                      |spruceui                      |6.2.5+1.21.1        |Manifest: NOSIGNATURE
+		spyglass_improvements-1.5.7+mc1.21+neoforge.jar   |Spyglass Improvements         |spyglass_improvements         |1.5.7               |Manifest: NOSIGNATURE
+		SubtleEffects-neoforge-1.21.1-1.14.3.jar          |Subtle Effects                |subtle_effects                |1.14.3              |Manifest: NOSIGNATURE
+		supplementaries-neoforge-1.21.1-3.6.4.jar         |Supplementaries               |supplementaries               |1.21.1-3.6.4        |Manifest: NOSIGNATURE
+		surveyor-1.2.4+1.21_mapped_moj_1.21.1.jar         |Surveyor Map Framework        |surveyor                      |1.2.4_1.21          |Manifest: NOSIGNATURE
+		TerraBlender-neoforge-1.21.1-4.1.0.8.jar          |TerraBlender                  |terrablender                  |4.1.0.8             |Manifest: NOSIGNATURE
+		Terralith_1.21.x_v2.5.8.jar                       |Terralith                     |terralith                     |2.5.8               |Manifest: NOSIGNATURE
+		TRansition-1.0.19-1.21.1-neoforge-SNAPSHOT.jar    |TRansition                    |transition                    |1.0.19              |Manifest: NOSIGNATURE
+		travelerslib-neoforge-1.21.1-0.5.6.jar            |Travelers Lib                 |travelerslib                  |0.5.6               |Manifest: NOSIGNATURE
+		TRender-1.0.13-1.21.1-neoforge-SNAPSHOT.jar       |TRender                       |trender                       |1.0.13              |Manifest: NOSIGNATURE
+		trimeffects-neoforge-mc1.21-2.1.1.jar             |TrimsEffects                  |trimeffects                   |2.1.1               |Manifest: NOSIGNATURE
+		upgrade_aquatic-1.21.1-7.0.1.jar                  |Upgrade Aquatic               |upgrade_aquatic               |7.0.1               |Manifest: NOSIGNATURE
+		veil-neoforge-1.21.1-4.0.0.jar                    |Veil                          |veil                          |4.0.0               |Manifest: NOSIGNATURE
+		voxy-0.2.14-alpha_mapped_moj_1.21.1.jar           |Voxy                          |voxy                          |0.2.14-alpha        |Manifest: NOSIGNATURE
+		wab-1.21.1-1.3.2.jar                              |Wan's Ancient Beasts          |wan_ancient_beasts            |1.3.2               |Manifest: NOSIGNATURE
+		yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.ja|YetAnotherConfigLib           |yet_another_config_lib_v3     |3.8.2+1.21.1-neoforg|Manifest: NOSIGNATURE
+		yumi-mc-foundation-1.0.0-beta.1+1.21.1-mojmap.jar |Yumi Minecraft Libraries: Foun|yumi_mc_core                  |1.0.0-beta.1+1.21.1 |Manifest: NOSIGNATURE
+		YungsApi-1.21.1-NeoForge-5.1.6.jar                |YUNG's API                    |yungsapi                      |1.21.1-NeoForge-5.1.|Manifest: NOSIGNATURE
+	Crash Report UUID: 791fd375-4d8a-4637-a4fa-6556d0234019
+	FML: 4.0.42
+	NeoForge: 21.1.228
+	Flywheel Backend: flywheel:indirect

@@ -1,16 +1,16 @@
 [rawOreCrushing]
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	ironExtraDropChance = 0.5
+	ironExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	goldExtraDropChance = 0.5
+	goldExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	copperExtraDropChance = 0.5
+	copperExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	zincExtraDropChance = 0.5
+	zincExtraDropChance = 1.0
 	# Default: 0.75
 	# Range: 0.0 ~ 1.0
 	experienceChance = 0.75
@@ -18,16 +18,16 @@
 [rawOreBlockCrushing]
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	ironExtraDropChance = 0.5
+	ironExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	goldExtraDropChance = 0.5
+	goldExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	copperExtraDropChance = 0.5
+	copperExtraDropChance = 1.0
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	zincExtraDropChance = 0.5
+	zincExtraDropChance = 1.0
 	# Default: 0.75
 	# Range: 0.0 ~ 1.0
 	experienceChance = 0.75

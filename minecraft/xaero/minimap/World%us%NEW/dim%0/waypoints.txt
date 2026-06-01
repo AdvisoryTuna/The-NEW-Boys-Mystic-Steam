@@ -1,0 +1,7 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:Dig Spot:D:-948:122:169:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:Exit:E:-953:55:187:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:Tavern, Plains:T:-1547:74:-252:14:false:0:gui.xaero_default:false:0:0:false
+waypoint:Home:H:-954:119:187:15:false:0:gui.xaero_default:false:0:0:false

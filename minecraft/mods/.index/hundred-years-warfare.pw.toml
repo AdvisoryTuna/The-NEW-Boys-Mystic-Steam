@@ -1,0 +1,18 @@
+filename = 'HundredYearsWar-0.6.1r-fix1-1.21.1-neoforge.jar'
+name = 'Hundred Years Warfare'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.6.1r-fix1'
+
+[download]
+hash = 'be3840b5c4ef8421b4277e010c48b16a877870584ab7b1f9e0d08a748784e1f9ff4d0e5e60a9ae33b7c7e8086c111c0ed3d72daaffaaa0f817e080398468d17b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sGwWd97l/versions/Yu2xJ7pH/HundredYearsWar-0.6.1r-fix1-1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'sGwWd97l'
+version = 'Yu2xJ7pH'

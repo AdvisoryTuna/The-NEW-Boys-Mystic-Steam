@@ -1,0 +1,84 @@
+import { $SmartAnimalBase } from "@package/travelers/server/animal/entity";
+import { $MobCategory_, $EntityType$EntityFactory_, $MobCategory, $EntityType$EntityFactory } from "@package/net/minecraft/world/entity";
+import { $HashSet } from "@package/java/util";
+import { $ResourceLocator } from "@package/travelers/server/animal/obj/locator";
+import { $AnimalSizeClass, $AnimalType } from "@package/travelers/server/animal/obj/misc";
+import { $TravelersAnimationControllers$AnimationController, $TravelersAnimationControllers$AnimationController_ } from "@package/travelers/server/animal/obj/animation";
+
+declare module "@package/travelers/server/animal/obj/attributes" {
+    export class $EntityBaseProperties<T extends $SmartAnimalBase> {
+        getLocator(): $ResourceLocator<T>;
+        setLocator(arg0: $ResourceLocator<T>): $EntityBaseProperties<T>;
+        getMaxHeadXRot(): number;
+        getMaxHeadYRot(): number;
+        getBoneResetTime(): number;
+        getFov(): number;
+        isRequiresSpecialRenderer(): boolean;
+        getRenderScale(): number;
+        setFov(arg0: number): $EntityBaseProperties<T>;
+        setMaxHeadRotation(arg0: number, arg1: number): $EntityBaseProperties<T>;
+        isBabyAnimations(): boolean;
+        getMaxTurnRate(): number;
+        getSizeDimorphism(): number;
+        setMaxHeadYRot(arg0: number): $EntityBaseProperties<T>;
+        getDimensionsMale(): number[];
+        getTurnSmoothRate(): number;
+        getSizeClass(): $AnimalSizeClass;
+        setMaxHeadXRot(arg0: number): $EntityBaseProperties<T>;
+        setSpecialRenderer(): $EntityBaseProperties<T>;
+        getAnimalType(): $AnimalType;
+        getRenderScaleMale(): number;
+        setDimensionsMale(arg0: number, arg1: number): $EntityBaseProperties<T>;
+        setRenderScaleMale(arg0: number): $EntityBaseProperties<T>;
+        setBabyAnimations(): $EntityBaseProperties<T>;
+        setRenderScale(arg0: number): $EntityBaseProperties<T>;
+        setBoneResetTime(arg0: number): $EntityBaseProperties<T>;
+        getControllers(): $HashSet<$TravelersAnimationControllers$AnimationController>;
+        setSizeDimorphism(arg0: number): $EntityBaseProperties<T>;
+        setTurnSmoothRate(arg0: number): $EntityBaseProperties<T>;
+        setAnimalType(arg0: $AnimalType): $EntityBaseProperties<T>;
+        setSizeClass(arg0: $AnimalSizeClass): $EntityBaseProperties<T>;
+        setMaxTurnRate(arg0: number): $EntityBaseProperties<T>;
+        addAnimationController(arg0: $TravelersAnimationControllers$AnimationController_): $EntityBaseProperties<T>;
+        constructor();
+        get requiresSpecialRenderer(): boolean;
+        get controllers(): $HashSet<$TravelersAnimationControllers$AnimationController>;
+    }
+    export class $EntityAttributeProperties<T extends $SmartAnimalBase> {
+        getDimensions(): number[];
+        setCategory(arg0: $MobCategory_): $EntityAttributeProperties<T>;
+        getCategory(): $MobCategory;
+        getFlyingSpeed(): number;
+        getMaxHealth(): number;
+        isPersistent(): boolean;
+        setFlyingSpeed(arg0: number): $EntityAttributeProperties<T>;
+        getAttackDamage(): number;
+        getEyeHeight(): number;
+        setTrackingRange(arg0: number): $EntityAttributeProperties<T>;
+        setSwimmingSpeedMultiplier(arg0: number): $EntityAttributeProperties<T>;
+        getRunningSpeedMultiplier(): number;
+        getSwimmingSpeedMultiplier(): number;
+        isSpawnFar(): boolean;
+        getMovementSpeed(): number;
+        getAttackKnockback(): number;
+        getFollowRange(): number;
+        setSpawnFar(): $EntityAttributeProperties<T>;
+        setMaxHealth(arg0: number): $EntityAttributeProperties<T>;
+        setMovementSpeed(arg0: number): $EntityAttributeProperties<T>;
+        setEntityFactory(arg0: $EntityType$EntityFactory_<T>): $EntityAttributeProperties<T>;
+        setDimensions(arg0: number, arg1: number): $EntityAttributeProperties<T>;
+        setWaterEfficiency(arg0: number): $EntityAttributeProperties<T>;
+        setAttackDamage(arg0: number): $EntityAttributeProperties<T>;
+        setAttackSpeed(arg0: number): $EntityAttributeProperties<T>;
+        setFollowRange(arg0: number): $EntityAttributeProperties<T>;
+        setAttackKnockback(arg0: number): $EntityAttributeProperties<T>;
+        setEyeHeight(arg0: number): $EntityAttributeProperties<T>;
+        getTrackingRange(): number;
+        getAttackSpeed(): number;
+        getWaterEfficiency(): number;
+        getEntityFactory(): $EntityType$EntityFactory<T>;
+        setPersistent(): $EntityAttributeProperties<T>;
+        setRunningSpeedMultiplier(arg0: number): $EntityAttributeProperties<T>;
+        constructor();
+    }
+}

@@ -20,15 +20,15 @@
 	#Extra per-structure spawn gate applied after the normal structure-set placement picks a candidate chunk.
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
-	skyVillageSpawnChance = 1.0
+	skyVillageSpawnChance = 0.5
 	#Requested spacing for Sky Village structures. Current structure-set placement is still data-driven, so this is only applied when the generator can do so safely.
 	# Default: 80
 	# Range: 1 ~ 4096
-	skyVillageSpacing = 80
+	skyVillageSpacing = 1000
 	#Requested separation for Sky Village structures. Current structure-set placement is still data-driven, so this is only applied when the generator can do so safely.
 	# Default: 40
 	# Range: 0 ~ 4095
-	skyVillageSeparation = 40
+	skyVillageSeparation = 500
 	#Extra Y offset applied to both bundled Sky Village structures during world generation. Positive values generate higher, negative values lower. Changes affect only newly generated chunks.
 	# Default: 0
 	# Range: -256 ~ 256

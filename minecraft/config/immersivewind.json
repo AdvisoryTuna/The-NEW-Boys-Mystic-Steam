@@ -5,8 +5,8 @@
   "enableSplashParticles": true,
   "fogRainMultiplier": 1.0,
   "fogThunderMultiplier": 2.0,
-  "rainBoxSize": 15,
-  "rainBoxHeight": 15,
+  "rainBoxSize": 10,
+  "rainBoxHeight": 10,
   "rainParticleCount": 200.0,
   "debugMode": false,
   "particleDebugMode": false,
@@ -27,7 +27,12 @@
     "minecraft:campfire_signal_smoke",
     "minecraft:soul_fire_flame",
     "minecraft:large_smoke",
-    "minecraft:gust_emitter_small"
+    "minecraft:gust_emitter_small",
+    "railways:chimneypush_medium",
+    "railways:chimneypush_small",
+    "railways:smoke",
+    "railways:smoke_puff_medium",
+    "railways:smoke_puff_small"
   ],
   "lockWindDirection": false,
   "lockedWindDirection": 0,
@@ -35,7 +40,7 @@
   "lockedWindStrength": 5,
   "rainAlpha": 0.6,
   "enableRainBasedAlphaLighting": false,
-  "enableSwayingLanterns": true,
+  "enableSwayingLanterns": false,
   "enableSwayingGrass": true,
   "grassRenderDistance": 15,
   "grassFadeDistance": 5

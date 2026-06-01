@@ -1,25 +1,18 @@
-filename = 'reliquified_irons_spells_and_spellbooks-1.21.1-0.2.4.jar'
+filename = 'reliquified_irons_spells_and_spellbooks-1.21.1-0.2.5.jar'
 name = "Reliquified Iron's Spells 'n Spellbooks"
-side = 'both'
+side = ''
+x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.2.4'
+x-prismlauncher-version-number = '0.2.5'
 
 [download]
-hash = 'c51e4e4dee1e97c3d021b5e5f31d51e81fa7b3299e512260b08dee6f03aa8229860db07f2add14f1bffd5046bc9f1c1aadd530bac1830060acd17e1872ab17e6'
+hash = 'dc2d628aea2d0ebb3d57c0735f05720792f0bbe760824f159e697824d96e087ce00d2a12c7f17c099b775e372c3c83cafb2ec5bbf8492523c1dd273cde5799db'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/NFDUFVtK/versions/wUolVe5i/reliquified_irons_spells_and_spellbooks-1.21.1-0.2.4.jar'
+url = 'https://cdn.modrinth.com/data/NFDUFVtK/versions/6q8OdA4G/reliquified_irons_spells_and_spellbooks-1.21.1-0.2.5.jar'
 
 [update.modrinth]
 mod-id = 'NFDUFVtK'
-version = 'wUolVe5i'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'OCJRPujW'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 's4OWxYQQ'
-type = 'REQUIRED'
+version = '6q8OdA4G'

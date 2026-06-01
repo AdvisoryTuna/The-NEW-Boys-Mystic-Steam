@@ -44,7 +44,7 @@ fallbackFailHandling = "MISSING"
 # How to display areas that aren't explored yet
 # options: CLOUDS, EMPTY
 # default: EMPTY
-emptyHandling = "EMPTY"
+emptyHandling = "CLOUDS"
 
 [structureMarkers]
 	"minecraft:start/bastion_remnant" = true

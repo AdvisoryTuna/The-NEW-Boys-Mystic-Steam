@@ -1,18 +1,18 @@
-filename = 'Sky-Archipelago-1.2.2.jar'
+filename = 'sky_archipelago-1.3.3.jar'
 name = 'Sky Archipelago'
 side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.2.2'
+x-prismlauncher-version-number = '1.3.3'
 
 [download]
-hash = 'e2f46c0efebfd337a8c1922a62794169813c2d534bad618770f5b2e83d25c3e50f8641a4c42695e666f0771a0fd56be6071105e3f0a26c8ab78c88f73c4996d3'
+hash = '4412f7c3afdbfc061250ea14ef7ce029722a8ca1d2bb669983032ee3417e0aa01c866f8e4a3f14845f36df2e26a42729c6eb28ed2db76ca9ab277ad7c6dd55b1'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/sHFNUlBU/versions/Sr6avIdl/sky_archipelago-1.2.2.jar'
+url = 'https://cdn.modrinth.com/data/sHFNUlBU/versions/8gS6islc/sky_archipelago-1.3.3.jar'
 
 [update.modrinth]
 mod-id = 'sHFNUlBU'
-version = 'Sr6avIdl'
+version = '8gS6islc'

@@ -1,0 +1,16 @@
+export * as minecraft from "@package/net/minecraft";
+export * as neoforged from "@package/net/neoforged";
+export * as fabricmc from "@package/net/fabricmc";
+export * as createmod from "@package/net/createmod";
+export * as mehvahdjukaar from "@package/net/mehvahdjukaar";
+export * as caffeinemc from "@package/net/caffeinemc";
+export * as irisshaders from "@package/net/irisshaders";
+export * as darkhax from "@package/net/darkhax";
+export * as raphimc from "@package/net/raphimc";
+export * as hecco from "@package/net/hecco";
+export * as potionstudios from "@package/net/potionstudios";
+export * as wanmine from "@package/net/wanmine";
+export * as werdei from "@package/net/werdei";
+export * as alshanex from "@package/net/alshanex";
+export * as venturecraft from "@package/net/venturecraft";
+export * as yeoxuhang from "@package/net/yeoxuhang";

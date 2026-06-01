@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"crittersandcompanions:clam"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:tube_worm"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

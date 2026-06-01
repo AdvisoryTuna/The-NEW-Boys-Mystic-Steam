@@ -1,0 +1,18 @@
+filename = 'subwild-neoforge-1.21.1-1.0.4.jar'
+name = 'Subterranean Wilderness Revival'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.4'
+
+[download]
+hash = '6273dda9cba4f2148f98c7ef0db5c7283189cbaf54d005564beea1bb7f3287d7c2cbc9d999c20042cd745c7be0e40c47b1487ca2edfd50f4aa27240570abe7b4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wNDKEeyO/versions/Sq411AY5/subwild-neoforge-1.21.1-1.0.4.jar'
+
+[update.modrinth]
+mod-id = 'wNDKEeyO'
+version = 'Sq411AY5'
