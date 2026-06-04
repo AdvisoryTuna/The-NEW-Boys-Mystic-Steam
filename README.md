@@ -1,1 +1,0 @@
-This is a test version of The New Bois Minecraft mod pack

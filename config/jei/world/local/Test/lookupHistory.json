@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"immersiveengineering:aluminum_sign"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"immersiveengineering:ingot_aluminum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:crushed_raw_aluminum"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

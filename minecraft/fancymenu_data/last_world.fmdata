@@ -1,7 +1,0 @@
-type = last_world
-
-last_world {
-  is_server = false
-  world = C:/Users/brian/AppData/Roaming/PrismLauncher/instances/The NEW Boys - Mystic & Steam Modified/minecraft/saves/World_NEW
-}
-

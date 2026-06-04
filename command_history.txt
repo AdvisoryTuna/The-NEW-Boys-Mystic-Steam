@@ -1,0 +1,4 @@
+/effect give SunriseLotus minecraft:speed infinite 10 false
+/effect give SunriseLotus minecraft:speed infinite 20 false
+/effect give SunriseLotus minecraft:jump_boost infinite 4 false
+/effect give SunriseLotus minecraft:speed infinite 20 false
