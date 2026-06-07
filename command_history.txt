@@ -2,3 +2,6 @@
 /effect give SunriseLotus minecraft:speed infinite 20 false
 /effect give SunriseLotus minecraft:jump_boost infinite 4 false
 /effect give SunriseLotus minecraft:speed infinite 20 false
+/locate biome minecraft:deep_dark
+/tp @s 228 -19 -276
+/effect give SunriseLotus minecraft:night_vision infinite 1 false

@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"deeperdarker:warden_carapace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:industrial_iron_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"dndecor:industrial_plating_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"upgrade_aquatic:bedroll"},"type":"item_stack","bookmarkType":"INGREDIENT"},

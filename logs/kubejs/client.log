@@ -1,21 +1,21 @@
-[02:56:03] [INIT] KubeJS 2101.7.2-build.368; MC 2101 NeoForge
-[02:56:03] [INIT] Loaded plugins:
-[02:56:03] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
-[02:56:03] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
-[02:56:03] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
-[02:56:03] [INIT] - com.jesz.createdieselgenerators.compat.kubejs.CDGKubeJSPlugin
-[02:56:03] [INIT] - com.squoshi.irons_spells_js.IronsSpellsJSPlugin
-[02:56:03] [INIT] - com.tom.createores.kubejs.KubeJSExcavation
-[02:56:03] [INIT] - moe.wolfgirl.probejs.plugin.ProbeJSKJSPlugin
-[02:56:03] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbquests.kubejs.FTBQuestsKubeJSPlugin
-[02:56:03] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbteams.kubejs.FTBTeamsKubeJSPlugin
-[02:56:03] [INIT] - com.almostreliable.ponderjs.KubePlugin
-[02:56:03] [INIT] - fr.iglee42.createcasing.kubejs.EncasedKJSPlugin
-[02:56:03] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
-[02:56:03] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
-[02:56:03] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
-[02:56:03] [INIT] - com.sammy.malum.compat.kubejs.MalumJSPlugin
-[02:56:04] [INFO] client_scripts:main.js#2: Hello, World! (Loaded client example script)
-[02:56:04] [INFO] Loaded script client_scripts:main.js in 0.001 s
-[02:56:04] [INFO] Loaded 1/1 KubeJS client scripts in 0.148 s with 0 errors and 0 warnings
-[02:56:14] [INFO] Client resource reload complete!
+[14:54:19] [INIT] KubeJS 2101.7.2-build.368; MC 2101 NeoForge
+[14:54:19] [INIT] Loaded plugins:
+[14:54:19] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[14:54:19] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[14:54:19] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[14:54:19] [INIT] - com.jesz.createdieselgenerators.compat.kubejs.CDGKubeJSPlugin
+[14:54:19] [INIT] - com.squoshi.irons_spells_js.IronsSpellsJSPlugin
+[14:54:19] [INIT] - com.tom.createores.kubejs.KubeJSExcavation
+[14:54:19] [INIT] - moe.wolfgirl.probejs.plugin.ProbeJSKJSPlugin
+[14:54:19] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbquests.kubejs.FTBQuestsKubeJSPlugin
+[14:54:19] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbteams.kubejs.FTBTeamsKubeJSPlugin
+[14:54:19] [INIT] - com.almostreliable.ponderjs.KubePlugin
+[14:54:19] [INIT] - fr.iglee42.createcasing.kubejs.EncasedKJSPlugin
+[14:54:19] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
+[14:54:19] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
+[14:54:19] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
+[14:54:19] [INIT] - com.sammy.malum.compat.kubejs.MalumJSPlugin
+[14:54:19] [INFO] client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[14:54:19] [INFO] Loaded script client_scripts:main.js in 0.0 s
+[14:54:19] [INFO] Loaded 1/1 KubeJS client scripts in 0.167 s with 0 errors and 0 warnings
+[14:54:31] [INFO] Client resource reload complete!
